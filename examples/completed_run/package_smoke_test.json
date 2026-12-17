@@ -1,0 +1,16 @@
+{
+  "archive": "FreshMart_Graduate_Data_Engineering_Complete.zip",
+  "clean_extraction": true,
+  "stdlib_demo_exit_code": 0,
+  "checks": {
+    "raw_source_unchanged": true,
+    "schema_failure_preserved_sales": true,
+    "final_sales_count": 12240,
+    "expected_sales_count": 12240,
+    "fresh": true,
+    "original_revenue_nzd": "402858.70",
+    "original_profit_nzd": "97510.61"
+  },
+  "manifest_hashes_verified": 75,
+  "python_version": "3.12.16"
+}

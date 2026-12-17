@@ -1,0 +1,50 @@
+test_immutable_upload_and_existing_content_verification (test_external_contracts.AzureContractTests.test_immutable_upload_and_existing_content_verification) ... ok
+test_loop_and_count_mismatch_are_not_loaded (test_external_contracts.HttpTests.test_loop_and_count_mismatch_are_not_loaded) ... ok
+test_retry_budget_is_bounded (test_external_contracts.HttpTests.test_retry_budget_is_bounded) ... ok
+test_retry_rate_limit_then_success (test_external_contracts.HttpTests.test_retry_rate_limit_then_success) ... ok
+test_atomic_rollback_preserves_preexisting_sales (test_pipeline.PostgreSQLTests.test_atomic_rollback_preserves_preexisting_sales) ... ok
+test_bad_numeric_values_rejected (test_pipeline.PostgreSQLTests.test_bad_numeric_values_rejected) ... ok
+test_baseline_original_totals (test_pipeline.PostgreSQLTests.test_baseline_original_totals) ... ok
+test_custom_payment_mapping_keeps_eftpos (test_pipeline.PostgreSQLTests.test_custom_payment_mapping_keeps_eftpos) ... ok
+test_duplicate_conflict_quarantines_both (test_pipeline.PostgreSQLTests.test_duplicate_conflict_quarantines_both) ... ok
+test_duplicate_identical_accepts_one (test_pipeline.PostgreSQLTests.test_duplicate_identical_accepts_one) ... ok
+test_exact_arithmetic_rounds_after_aggregation (test_pipeline.PostgreSQLTests.test_exact_arithmetic_rounds_after_aggregation) ... ok
+test_existing_id_cannot_change_date (test_pipeline.PostgreSQLTests.test_existing_id_cannot_change_date) ... ok
+test_extra_and_duplicate_headers_blocked (test_pipeline.PostgreSQLTests.test_extra_and_duplicate_headers_blocked) ... ok
+test_freshness_is_computed_for_expected_batch (test_pipeline.PostgreSQLTests.test_freshness_is_computed_for_expected_batch) ... ok
+test_gate_blocks_whole_batch (test_pipeline.PostgreSQLTests.test_gate_blocks_whole_batch) ... ok
+test_invalid_product_fk_is_not_guessed (test_pipeline.PostgreSQLTests.test_invalid_product_fk_is_not_guessed) ... ok
+test_late_arrival_window_and_backfill (test_pipeline.PostgreSQLTests.test_late_arrival_window_and_backfill) ... ok
+test_missing_price_quarantine_and_verified_correction (test_pipeline.PostgreSQLTests.test_missing_price_quarantine_and_verified_correction) ... ok
+test_original_bytes_are_durable_in_database_even_on_failure (test_pipeline.PostgreSQLTests.test_original_bytes_are_durable_in_database_even_on_failure) ... ok
+test_paginated_real_http_extraction (test_pipeline.PostgreSQLTests.test_paginated_real_http_extraction) ... ok
+test_rerun_does_not_inflate_or_change_timestamps (test_pipeline.PostgreSQLTests.test_rerun_does_not_inflate_or_change_timestamps) ... ok
+test_schema_change_needs_explicit_alias (test_pipeline.PostgreSQLTests.test_schema_change_needs_explicit_alias) ... ok
+test_unknown_customer_and_blank_discount_follow_rules (test_pipeline.PostgreSQLTests.test_unknown_customer_and_blank_discount_follow_rules) ... ok
+test_update_changes_same_id_without_new_row (test_pipeline.PostgreSQLTests.test_update_changes_same_id_without_new_row) ... ok
+test_atomic_rollback_preserves_preexisting_sales (test_pipeline.SQLiteTests.test_atomic_rollback_preserves_preexisting_sales) ... ok
+test_bad_numeric_values_rejected (test_pipeline.SQLiteTests.test_bad_numeric_values_rejected) ... ok
+test_baseline_original_totals (test_pipeline.SQLiteTests.test_baseline_original_totals) ... ok
+test_custom_payment_mapping_keeps_eftpos (test_pipeline.SQLiteTests.test_custom_payment_mapping_keeps_eftpos) ... ok
+test_duplicate_conflict_quarantines_both (test_pipeline.SQLiteTests.test_duplicate_conflict_quarantines_both) ... ok
+test_duplicate_identical_accepts_one (test_pipeline.SQLiteTests.test_duplicate_identical_accepts_one) ... ok
+test_exact_arithmetic_rounds_after_aggregation (test_pipeline.SQLiteTests.test_exact_arithmetic_rounds_after_aggregation) ... ok
+test_existing_id_cannot_change_date (test_pipeline.SQLiteTests.test_existing_id_cannot_change_date) ... ok
+test_extra_and_duplicate_headers_blocked (test_pipeline.SQLiteTests.test_extra_and_duplicate_headers_blocked) ... ok
+test_freshness_is_computed_for_expected_batch (test_pipeline.SQLiteTests.test_freshness_is_computed_for_expected_batch) ... ok
+test_gate_blocks_whole_batch (test_pipeline.SQLiteTests.test_gate_blocks_whole_batch) ... ok
+test_invalid_product_fk_is_not_guessed (test_pipeline.SQLiteTests.test_invalid_product_fk_is_not_guessed) ... ok
+test_late_arrival_window_and_backfill (test_pipeline.SQLiteTests.test_late_arrival_window_and_backfill) ... ok
+test_missing_price_quarantine_and_verified_correction (test_pipeline.SQLiteTests.test_missing_price_quarantine_and_verified_correction) ... ok
+test_original_bytes_are_durable_in_database_even_on_failure (test_pipeline.SQLiteTests.test_original_bytes_are_durable_in_database_even_on_failure) ... ok
+test_paginated_real_http_extraction (test_pipeline.SQLiteTests.test_paginated_real_http_extraction) ... ok
+test_rerun_does_not_inflate_or_change_timestamps (test_pipeline.SQLiteTests.test_rerun_does_not_inflate_or_change_timestamps) ... ok
+test_schema_change_needs_explicit_alias (test_pipeline.SQLiteTests.test_schema_change_needs_explicit_alias) ... ok
+test_unknown_customer_and_blank_discount_follow_rules (test_pipeline.SQLiteTests.test_unknown_customer_and_blank_discount_follow_rules) ... ok
+test_update_changes_same_id_without_new_row (test_pipeline.SQLiteTests.test_update_changes_same_id_without_new_row) ... ok
+test_state_roundtrip_and_stale_push_rejected (test_state.StateTests.test_state_roundtrip_and_stale_push_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 10.249s
+
+OK

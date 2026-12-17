@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+    "dbt_version": "1.12.8",
+    "generated_at": "2026-12-17T04:48:47.351833Z"
+  },
+  "elapsed_time": 1.1892344951629639,
+  "results": [
+    {
+      "unique_id": "model.freshmart.dim_store",
+      "status": "success",
+      "execution_time": 0.20989418029785156,
+      "message": "SELECT 8"
+    },
+    {
+      "unique_id": "model.freshmart.dim_product",
+      "status": "success",
+      "execution_time": 0.2156522274017334,
+      "message": "SELECT 120"
+    },
+    {
+      "unique_id": "model.freshmart.dim_customer",
+      "status": "success",
+      "execution_time": 0.21556425094604492,
+      "message": "SELECT 501"
+    },
+    {
+      "unique_id": "model.freshmart.inventory_latest",
+      "status": "success",
+      "execution_time": 0.2152543067932129,
+      "message": "SELECT 960"
+    },
+    {
+      "unique_id": "test.freshmart.not_null_dim_store_store_id.8cb7c6ace0",
+      "status": "pass",
+      "execution_time": 0.11399054527282715,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.not_null_dim_customer_customer_id.9775012dfc",
+      "status": "pass",
+      "execution_time": 0.10569000244140625,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_dim_store_store_id.90e408e197",
+      "status": "pass",
+      "execution_time": 0.1298055648803711,
+      "message": null
+    },
+    {
+      "unique_id": "model.freshmart.stg_sales",
+      "status": "success",
+      "execution_time": 0.18251514434814453,
+      "message": "CREATE VIEW"
+    },
+    {
+      "unique_id": "test.freshmart.not_null_dim_product_product_id.02b1f06816",
+      "status": "pass",
+      "execution_time": 0.06242704391479492,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_dim_customer_customer_id.b42affccd1",
+      "status": "pass",
+      "execution_time": 0.05287361145019531,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_dim_product_product_id.46495bf7fe",
+      "status": "pass",
+      "execution_time": 0.16257810592651367,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.not_null_stg_sales_transaction_id.803f091231",
+      "status": "pass",
+      "execution_time": 0.1376173496246338,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_stg_sales_transaction_id.1bf73ef5ec",
+      "status": "pass",
+      "execution_time": 0.15607857704162598,
+      "message": null
+    },
+    {
+      "unique_id": "model.freshmart.dim_date",
+      "status": "success",
+      "execution_time": 0.04908132553100586,
+      "message": "SELECT 715"
+    },
+    {
+      "unique_id": "test.freshmart.not_null_dim_date_date_key.881d0a31b6",
+      "status": "pass",
+      "execution_time": 0.05363345146179199,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_dim_date_date_key.0869fd48f9",
+      "status": "pass",
+      "execution_time": 0.05431532859802246,
+      "message": null
+    },
+    {
+      "unique_id": "model.freshmart.fct_sales",
+      "status": "success",
+      "execution_time": 0.11382436752319336,
+      "message": "SELECT 12240"
+    },
+    {
+      "unique_id": "test.freshmart.not_null_fct_sales_transaction_date.c8a888c1d0",
+      "status": "pass",
+      "execution_time": 0.08616232872009277,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.not_null_fct_sales_transaction_id.c2eea1d776",
+      "status": "pass",
+      "execution_time": 0.08588528633117676,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.relationships_fct_sales_product_id__product_id__ref_dim_product_.91dd88b090",
+      "status": "pass",
+      "execution_time": 0.07699799537658691,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.relationships_fct_sales_customer_id__customer_id__ref_dim_customer_.f432b66392",
+      "status": "pass",
+      "execution_time": 0.08856081962585449,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.relationships_fct_sales_transaction_date__date_key__ref_dim_date_.bd79793a4c",
+      "status": "pass",
+      "execution_time": 0.08487153053283691,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.sales_business_rules",
+      "status": "pass",
+      "execution_time": 0.08546900749206543,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.relationships_fct_sales_store_id__store_id__ref_dim_store_.bd2f8c5e87",
+      "status": "pass",
+      "execution_time": 0.09062933921813965,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_fct_sales_transaction_id.2ad7b15be3",
+      "status": "pass",
+      "execution_time": 0.08878278732299805,
+      "message": null
+    },
+    {
+      "unique_id": "model.freshmart.daily_sales",
+      "status": "success",
+      "execution_time": 0.11790275573730469,
+      "message": "SELECT 550"
+    },
+    {
+      "unique_id": "model.freshmart.monthly_sales",
+      "status": "success",
+      "execution_time": 0.11480093002319336,
+      "message": "SELECT 19"
+    },
+    {
+      "unique_id": "model.freshmart.product_sales",
+      "status": "success",
+      "execution_time": 0.11334395408630371,
+      "message": "SELECT 120"
+    },
+    {
+      "unique_id": "model.freshmart.store_sales",
+      "status": "success",
+      "execution_time": 0.10899138450622559,
+      "message": "SELECT 8"
+    },
+    {
+      "unique_id": "test.freshmart.not_null_daily_sales_transaction_date.cd1030512d",
+      "status": "pass",
+      "execution_time": 0.03974556922912598,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.unique_daily_sales_transaction_date.08f8f70b34",
+      "status": "pass",
+      "execution_time": 0.04492688179016113,
+      "message": null
+    },
+    {
+      "unique_id": "test.freshmart.mart_reconciliation",
+      "status": "pass",
+      "execution_time": 0.05027961730957031,
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "max_reject_fraction": 0.10,
+  "lookback_days": 7,
+  "payment_mapping": "../reference/Data/mappings/payment_method_mapping.csv",
+  "header_aliases": {"selling_price": "unit_price"}
+}

@@ -1,0 +1,18 @@
+1. CSV ingestion: SUCCESS | new=60 updated=0 unchanged=0 rejects=0
+2. Safe rerun: SUCCESS | new=0 updated=0 unchanged=60 rejects=0
+3. Missing price quarantined: WARNING | new=59 updated=0 unchanged=0 rejects=1
+4. Verified source correction: SUCCESS | new=1 updated=0 unchanged=59 rejects=0
+5. Existing transaction update: SUCCESS | new=0 updated=1 unchanged=59 rejects=0
+6. Paginated JSON API: SUCCESS | new=60 updated=0 unchanged=0 rejects=0
+7. Schema change blocked: FAILED | new=0 updated=0 unchanged=0 rejects=0
+8. Reviewed schema alias: SUCCESS | new=60 updated=0 unchanged=0 rejects=0
+{
+  "raw_source_unchanged": true,
+  "schema_failure_preserved_sales": true,
+  "final_sales_count": 12240,
+  "expected_sales_count": 12240,
+  "fresh": true,
+  "original_revenue_nzd": "402858.70",
+  "original_profit_nzd": "97510.61"
+}
+Open: /workspace/scratch/c63c336c1399/freshmart-package-2rb0vwuy/FreshMart_Graduate_Data_Engineering_Complete/workspace/reports/morning_report.md

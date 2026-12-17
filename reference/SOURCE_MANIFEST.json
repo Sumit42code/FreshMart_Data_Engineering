@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/Sumit42code/Retail_Project_Excel_PostgeSQL_BI",
+  "commit": "30e4ae36e020bff6f0632fd482dd0f63ce290ef3",
+  "retrieved_date": "2026-12-17",
+  "description": "Synthetic FreshMart reference snapshot; CSV text decoded as UTF-8 and BOM removed. Git blob SHAs identify original source files.",
+  "files": [
+    {
+      "path": "Data/cleaned_Data/suppliers_clean.csv",
+      "bytes": 1034,
+      "sha": "dd92fd799f9e81aa47dc0e087078f440d98cbde8",
+      "header": "supplier_id,supplier_name,supplier_country,average_delivery_days,delivery_days_imputed_flag\r",
+      "rows": 25
+    },
+    {
+      "path": "Data/cleaned_Data/stores_clean.csv",
+      "bytes": 485,
+      "sha": "26af2b9af4c8448d861f4668dd888a602a08d8e3",
+      "header": "store_id,store_name,city,region,store_size\r",
+      "rows": 8
+    },
+    {
+      "path": "Data/cleaned_Data/customers_clean.csv",
+      "bytes": 26635,
+      "sha": "d8bba9cd2bded40ad58668f6cd723508fb694f66",
+      "header": "customer_id,customer_name,age_group,city,loyalty_member,registration_date\r",
+      "rows": 501
+    },
+    {
+      "path": "Data/cleaned_Data/products_clean.csv",
+      "bytes": 8630,
+      "sha": "8481e80b4cc3c83be21146ea860b321eb6b416a9",
+      "header": "product_id,product_name,category,subcategory,supplier_id,purchase_cost,selling_price,reorder_level,cost_imputed_flag\r",
+      "rows": 120
+    },
+    {
+      "path": "Data/cleaned_Data/inventory_clean.csv",
+      "bytes": 1057711,
+      "sha": "6ae9c9283416f0f216e8e7fc1749e6ca6cdf3588",
+      "header": "inventory_id,inventory_date,store_id,product_id,opening_stock,stock_received,units_sold,closing_stock,stock_received_imputed_flag,closing_stock_corrected_flag\r",
+      "rows": 17280
+    },
+    {
+      "path": "Data/cleaned_Data/sales_clean.csv",
+      "bytes": 940986,
+      "sha": "2a2e9b1c96a9861a814d4f0bf7d8d6a68b5a2fe6",
+      "header": "transaction_id,transaction_date,store_id,customer_id,product_id,quantity,unit_price,discount,payment_method,customer_missing_flag,discount_missing_flag,price_outlier_flag\r",
+      "rows": 12000
+    },
+    {
+      "path": "Data/mappings/payment_method_mapping.csv",
+      "bytes": 170,
+      "sha": "95beec18bcdb95eb21155a7f22c28e81eaf2f9ca",
+      "header": "raw_value,clean_value\r",
+      "rows": 8
+    },
+    {
+      "path": "SQL/07_create_views.sql",
+      "bytes": 11852,
+      "sha": "11548a689d026e1e43ec8735aa7ddc14bf4839d9",
+      "header": "-- VIEW 1: DETAILED SALES FACT VIEW\r",
+      "rows": 583
+    }
+  ],
+  "baseline": {
+    "transactions": 12000,
+    "net_revenue_exact": "402858.704000",
+    "net_revenue_display": "402858.70",
+    "cost": "305348.09",
+    "profit_exact": "97510.614000",
+    "profit_display": "97510.61",
+    "units": 32085
+  }
+}

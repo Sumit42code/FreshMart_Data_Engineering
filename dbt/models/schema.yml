@@ -1,0 +1,48 @@
+version: 2
+models:
+  - name: stg_sales
+    columns:
+      - name: transaction_id
+        data_tests: [unique, not_null]
+  - name: dim_date
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]
+  - name: dim_store
+    columns:
+      - name: store_id
+        data_tests: [unique, not_null]
+  - name: dim_product
+    columns:
+      - name: product_id
+        data_tests: [unique, not_null]
+  - name: dim_customer
+    columns:
+      - name: customer_id
+        data_tests: [unique, not_null]
+  - name: fct_sales
+    description: One product sale per transaction_id; exact money retained until reporting.
+    columns:
+      - name: transaction_id
+        data_tests: [unique, not_null]
+      - name: transaction_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: "ref('dim_date')", field: date_key}
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_product')", field: product_id}
+      - name: store_id
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_store')", field: store_id}
+      - name: customer_id
+        data_tests:
+          - relationships:
+              arguments: {to: "ref('dim_customer')", field: customer_id}
+  - name: daily_sales
+    columns:
+      - name: transaction_date
+        data_tests: [unique, not_null]

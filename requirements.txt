@@ -1,0 +1,5 @@
+# The SQLite demo uses only Python's standard library; pip is optional.
+psycopg[binary]==3.3.10
+dbt-core==1.12.8
+dbt-postgres==1.11.0
+tzdata==2026.6

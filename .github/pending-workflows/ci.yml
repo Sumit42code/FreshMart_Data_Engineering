@@ -1,0 +1,64 @@
+name: FreshMart validation
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.py'
+      - 'dbt/**'
+      - 'config/**'
+      - 'reference/**'
+      - 'requirements*.txt'
+      - '.github/workflows/**'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python-and-postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: freshmart
+          POSTGRES_USER: freshmart
+          POSTGRES_PASSWORD: ci-synthetic-only
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U freshmart -d freshmart"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      CI_DATABASE_URL: postgresql://freshmart:ci-synthetic-only@localhost:5432/freshmart?sslmode=disable
+      TEST_DATABASE_URL: postgresql://freshmart:ci-synthetic-only@localhost:5432/freshmart_tests?sslmode=disable
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: '3.13'}
+      - run: python -m pip install -r requirements.txt -r requirements-azure.txt
+      - name: Create isolated test database
+        run: |
+          python - <<'PY'
+          import os, psycopg
+          with psycopg.connect(os.environ['CI_DATABASE_URL'], autocommit=True) as connection:
+              connection.execute('CREATE DATABASE freshmart_tests')
+          PY
+      - run: python -m unittest discover -s tests -v
+      - name: SQLite complete demo
+        run: python run_pipeline.py demo --date 2026-12-16 --workspace sqlite-demo
+      - name: PostgreSQL complete demo
+        env:
+          DATABASE_URL: ${{ env.CI_DATABASE_URL }}
+        run: python run_pipeline.py demo --date 2026-12-16 --workspace postgres-demo
+      - name: dbt build and data tests
+        env:
+          DATABASE_URL: ${{ env.CI_DATABASE_URL }}
+        run: python scripts/dbt_build.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: validation-evidence
+          path: |
+            sqlite-demo/reports/
+            postgres-demo/reports/
+            dbt/target/run_results.json
+          retention-days: 14

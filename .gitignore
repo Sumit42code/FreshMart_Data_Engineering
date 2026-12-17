@@ -1,0 +1,12 @@
+workspace/
+.freshmart*/
+__pycache__/
+*.pyc
+*.sqlite*
+.venv/
+.env
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+.state-head
+test-results/

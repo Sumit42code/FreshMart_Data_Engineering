@@ -1,0 +1,87 @@
+{
+  "steps": [
+    {
+      "step": "1. CSV ingestion",
+      "status": "SUCCESS",
+      "inserted": 60,
+      "updated": 0,
+      "unchanged": 0,
+      "rejected_rows": 0,
+      "reconciliation": "PASS"
+    },
+    {
+      "step": "2. Safe rerun",
+      "status": "SUCCESS",
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 60,
+      "rejected_rows": 0,
+      "reconciliation": "PASS"
+    },
+    {
+      "step": "3. Missing price quarantined",
+      "status": "WARNING",
+      "inserted": 59,
+      "updated": 0,
+      "unchanged": 0,
+      "rejected_rows": 1,
+      "reconciliation": "PASS"
+    },
+    {
+      "step": "4. Verified source correction",
+      "status": "SUCCESS",
+      "inserted": 1,
+      "updated": 0,
+      "unchanged": 59,
+      "rejected_rows": 0,
+      "reconciliation": "PASS"
+    },
+    {
+      "step": "5. Existing transaction update",
+      "status": "SUCCESS",
+      "inserted": 0,
+      "updated": 1,
+      "unchanged": 59,
+      "rejected_rows": 0,
+      "reconciliation": "PASS"
+    },
+    {
+      "step": "6. Paginated JSON API",
+      "status": "SUCCESS",
+      "inserted": 60,
+      "updated": 0,
+      "unchanged": 0,
+      "rejected_rows": 0,
+      "reconciliation": "PASS"
+    },
+    {
+      "step": "7. Schema change blocked",
+      "status": "FAILED",
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 0,
+      "rejected_rows": 0,
+      "reconciliation": "NOT_COMMITTED"
+    },
+    {
+      "step": "8. Reviewed schema alias",
+      "status": "SUCCESS",
+      "inserted": 60,
+      "updated": 0,
+      "unchanged": 0,
+      "rejected_rows": 0,
+      "reconciliation": "PASS"
+    }
+  ],
+  "checks": {
+    "raw_source_unchanged": true,
+    "schema_failure_preserved_sales": true,
+    "final_sales_count": 12240,
+    "expected_sales_count": 12240,
+    "fresh": true,
+    "original_revenue_nzd": "402858.70",
+    "original_profit_nzd": "97510.61"
+  },
+  "synthetic_data": true,
+  "note": "Azure is optional; GitHub schedule starts only after repository activation"
+}

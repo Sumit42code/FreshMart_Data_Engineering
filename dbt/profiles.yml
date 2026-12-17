@@ -1,0 +1,14 @@
+freshmart:
+  target: local
+  outputs:
+    local:
+      type: postgres
+      host: "{{ env_var('DBT_HOST', 'localhost') }}"
+      port: "{{ env_var('DBT_PORT', '5432') | int }}"
+      user: "{{ env_var('DBT_USER', 'freshmart') }}"
+      password: "{{ env_var('DBT_PASSWORD') }}"
+      dbname: "{{ env_var('DBT_DATABASE', 'freshmart') }}"
+      schema: freshmart_analytics
+      threads: 4
+      sslmode: "{{ env_var('DBT_SSLMODE', 'require') }}"
+      connect_timeout: 15

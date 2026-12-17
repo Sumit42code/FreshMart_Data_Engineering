@@ -1,5 +1,7 @@
 # FreshMart NZ — Retail Data Engineering
 
+> Repository setup is in progress. Application code is uploaded for review. Reference CSV publication requires the owner's explicit approval; GitHub workflows are staged in `.github/pending-workflows/` and are not active yet. The downloaded complete ZIP still runs locally. See `SETUP_STATUS.md`.
+
 A complete batch pipeline built on Sumit Uniyal's existing Excel, PostgreSQL and Power BI FreshMart project. It preserves the original retail data and adds an HTTP/CSV source, immutable raw history, validation, quarantine, transactional upserts, exact reconciliation, PostgreSQL/dbt models and scheduled GitHub workflows.
 
 Start on Windows:

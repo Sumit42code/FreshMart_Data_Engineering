@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: freshmart
+    schema: freshmart
+    tables:
+      - name: sales
+      - name: products
+      - name: stores
+      - name: customers
+      - name: suppliers
+      - name: inventory

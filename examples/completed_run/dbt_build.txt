@@ -1,0 +1,78 @@
+04:48:45  Running with dbt=1.12.8
+04:48:45  State adapter: dbt-state v2.71.1 is enabled
+04:48:45  Registered adapter: postgres=1.11.0
+04:48:46  Found 11 models, 21 data tests, 6 sources, 480 macros
+04:48:46  
+04:48:46  Concurrency: 4 threads (target='local')
+04:48:46  
+04:48:46  State adapter: No credentials for dbt State detected. To authenticate without a browser, set DBT_CLOUD_TOKEN and DBT_CLOUD_ACCOUNT_HOST environment variables. Otherwise, invoke dbt from an attached terminal to log in through the browser. See https://docs.getdbt.com/docs/deploy/dbt-state-cicd for more information.
+04:48:46  1 of 32 START sql table model freshmart_analytics.dim_customer ................. [RUN]
+04:48:46  2 of 32 START sql table model freshmart_analytics.dim_product .................. [RUN]
+04:48:46  3 of 32 START sql table model freshmart_analytics.dim_store .................... [RUN]
+04:48:46  4 of 32 START sql table model freshmart_analytics.inventory_latest ............. [RUN]
+04:48:46  3 of 32 OK created sql table model freshmart_analytics.dim_store ............... [SELECT 8 in 0.21s]
+04:48:46  2 of 32 OK created sql table model freshmart_analytics.dim_product ............. [SELECT 120 in 0.22s]
+04:48:46  1 of 32 OK created sql table model freshmart_analytics.dim_customer ............ [SELECT 501 in 0.22s]
+04:48:46  4 of 32 OK created sql table model freshmart_analytics.inventory_latest ........ [SELECT 960 in 0.22s]
+04:48:46  5 of 32 START sql view model freshmart_analytics.stg_sales ..................... [RUN]
+04:48:46  6 of 32 START test not_null_dim_store_store_id ................................. [RUN]
+04:48:46  7 of 32 START test unique_dim_store_store_id ................................... [RUN]
+04:48:46  8 of 32 START test not_null_dim_customer_customer_id ........................... [RUN]
+04:48:46  6 of 32 PASS not_null_dim_store_store_id ....................................... [PASS in 0.11s]
+04:48:46  9 of 32 START test not_null_dim_product_product_id ............................. [RUN]
+04:48:46  8 of 32 PASS not_null_dim_customer_customer_id ................................. [PASS in 0.11s]
+04:48:46  7 of 32 PASS unique_dim_store_store_id ......................................... [PASS in 0.13s]
+04:48:46  10 of 32 START test unique_dim_customer_customer_id ............................ [RUN]
+04:48:46  11 of 32 START test unique_dim_product_product_id .............................. [RUN]
+04:48:46  5 of 32 OK created sql view model freshmart_analytics.stg_sales ................ [CREATE VIEW in 0.18s]
+04:48:46  9 of 32 PASS not_null_dim_product_product_id ................................... [PASS in 0.06s]
+04:48:46  12 of 32 START test not_null_stg_sales_transaction_id .......................... [RUN]
+04:48:46  10 of 32 PASS unique_dim_customer_customer_id .................................. [PASS in 0.05s]
+04:48:46  13 of 32 START test unique_stg_sales_transaction_id ............................ [RUN]
+04:48:46  11 of 32 PASS unique_dim_product_product_id .................................... [PASS in 0.16s]
+04:48:46  12 of 32 PASS not_null_stg_sales_transaction_id ................................ [PASS in 0.14s]
+04:48:46  13 of 32 PASS unique_stg_sales_transaction_id .................................. [PASS in 0.16s]
+04:48:46  14 of 32 START sql table model freshmart_analytics.dim_date .................... [RUN]
+04:48:46  15 of 32 START sql table model freshmart_analytics.fct_sales ................... [RUN]
+04:48:46  14 of 32 OK created sql table model freshmart_analytics.dim_date ............... [SELECT 715 in 0.05s]
+04:48:46  16 of 32 START test not_null_dim_date_date_key ................................. [RUN]
+04:48:46  17 of 32 START test unique_dim_date_date_key ................................... [RUN]
+04:48:46  16 of 32 PASS not_null_dim_date_date_key ....................................... [PASS in 0.05s]
+04:48:46  17 of 32 PASS unique_dim_date_date_key ......................................... [PASS in 0.05s]
+04:48:46  15 of 32 OK created sql table model freshmart_analytics.fct_sales .............. [SELECT 12240 in 0.11s]
+04:48:46  18 of 32 START test not_null_fct_sales_transaction_date ........................ [RUN]
+04:48:46  19 of 32 START test not_null_fct_sales_transaction_id .......................... [RUN]
+04:48:46  20 of 32 START test relationships_fct_sales_customer_id__customer_id__ref_dim_customer_  [RUN]
+04:48:46  21 of 32 START test relationships_fct_sales_product_id__product_id__ref_dim_product_  [RUN]
+04:48:47  18 of 32 PASS not_null_fct_sales_transaction_date .............................. [PASS in 0.09s]
+04:48:47  19 of 32 PASS not_null_fct_sales_transaction_id ................................ [PASS in 0.09s]
+04:48:47  21 of 32 PASS relationships_fct_sales_product_id__product_id__ref_dim_product_ . [PASS in 0.08s]
+04:48:47  20 of 32 PASS relationships_fct_sales_customer_id__customer_id__ref_dim_customer_  [PASS in 0.09s]
+04:48:47  22 of 32 START test relationships_fct_sales_store_id__store_id__ref_dim_store_ . [RUN]
+04:48:47  23 of 32 START test relationships_fct_sales_transaction_date__date_key__ref_dim_date_  [RUN]
+04:48:47  24 of 32 START test sales_business_rules ....................................... [RUN]
+04:48:47  25 of 32 START test unique_fct_sales_transaction_id ............................ [RUN]
+04:48:47  23 of 32 PASS relationships_fct_sales_transaction_date__date_key__ref_dim_date_  [PASS in 0.08s]
+04:48:47  24 of 32 PASS sales_business_rules ............................................. [PASS in 0.09s]
+04:48:47  22 of 32 PASS relationships_fct_sales_store_id__store_id__ref_dim_store_ ....... [PASS in 0.09s]
+04:48:47  25 of 32 PASS unique_fct_sales_transaction_id .................................. [PASS in 0.09s]
+04:48:47  26 of 32 START sql table model freshmart_analytics.daily_sales ................. [RUN]
+04:48:47  27 of 32 START sql table model freshmart_analytics.monthly_sales ............... [RUN]
+04:48:47  28 of 32 START sql table model freshmart_analytics.product_sales ............... [RUN]
+04:48:47  29 of 32 START sql table model freshmart_analytics.store_sales ................. [RUN]
+04:48:47  26 of 32 OK created sql table model freshmart_analytics.daily_sales ............ [SELECT 550 in 0.12s]
+04:48:47  27 of 32 OK created sql table model freshmart_analytics.monthly_sales .......... [SELECT 19 in 0.11s]
+04:48:47  28 of 32 OK created sql table model freshmart_analytics.product_sales .......... [SELECT 120 in 0.11s]
+04:48:47  29 of 32 OK created sql table model freshmart_analytics.store_sales ............ [SELECT 8 in 0.11s]
+04:48:47  30 of 32 START test mart_reconciliation ........................................ [RUN]
+04:48:47  31 of 32 START test not_null_daily_sales_transaction_date ...................... [RUN]
+04:48:47  32 of 32 START test unique_daily_sales_transaction_date ........................ [RUN]
+04:48:47  31 of 32 PASS not_null_daily_sales_transaction_date ............................ [PASS in 0.04s]
+04:48:47  32 of 32 PASS unique_daily_sales_transaction_date .............................. [PASS in 0.04s]
+04:48:47  30 of 32 PASS mart_reconciliation .............................................. [PASS in 0.05s]
+04:48:47  
+04:48:47  Finished running 10 table models, 21 data tests, 1 view model in 0 hours 0 minutes and 1.19 seconds (1.19s).
+04:48:47  
+04:48:47  Completed successfully
+04:48:47  
+04:48:47  Done. PASS=32 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=32

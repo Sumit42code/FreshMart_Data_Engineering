@@ -1,0 +1,64 @@
+name: FreshMart overnight
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/overnight.yml']
+  schedule:
+    # UTC: 03:17 NZDT / 02:17 NZST. GitHub schedules can be delayed.
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+    inputs:
+      batch_date:
+        description: 'Optional NZ business date (YYYY-MM-DD). Blank = yesterday in NZ.'
+        required: false
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: freshmart-overnight-writer
+  cancel-in-progress: false
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Blank secret => persistent synthetic SQLite demo on a separate state branch.
+      # Nonblank => reachable hosted PostgreSQL, schema freshmart.
+      DATABASE_URL: ${{ secrets.FRESHMART_DATABASE_URL }}
+      REQUESTED_DATE: ${{ inputs.batch_date }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: {python-version: '3.13'}
+      - run: python -m pip install -r requirements.txt
+      - name: Restore durable synthetic demo state
+        id: restore
+        if: env.DATABASE_URL == ''
+        run: python scripts/state.py restore
+      - name: Ingest yesterday or requested date
+        run: |
+          args=()
+          if [ -n "$REQUESTED_DATE" ]; then args+=(--date "$REQUESTED_DATE"); fi
+          python run_pipeline.py run "${args[@]}"
+      - name: Build PostgreSQL reporting marts
+        if: env.DATABASE_URL != ''
+        run: python scripts/dbt_build.py
+      - name: Save synthetic state including failed-run audit
+        if: always() && env.DATABASE_URL == '' && steps.restore.outcome == 'success'
+        run: python scripts/state.py save
+      - name: Morning summary
+        if: always()
+        run: |
+          if [ -f workspace/reports/morning_report.md ]; then
+            cat workspace/reports/morning_report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: morning-report-${{ github.run_number }}
+          path: |
+            workspace/reports/
+            workspace/exports/
+            dbt/target/run_results.json
+          retention-days: 14

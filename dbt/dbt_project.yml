@@ -1,0 +1,14 @@
+name: freshmart
+version: '1.0.0'
+config-version: 2
+profile: freshmart
+model-paths: [models]
+test-paths: [tests]
+clean-targets: [target, dbt_packages]
+models:
+  freshmart:
+    +materialized: view
+    marts:
+      +materialized: table
+flags:
+  send_anonymous_usage_stats: false
