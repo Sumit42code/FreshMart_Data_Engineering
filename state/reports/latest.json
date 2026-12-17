@@ -1,0 +1,47 @@
+{
+  "latest_run": {
+    "accepted_net_micro": 1881833500,
+    "accepted_rows": 60,
+    "archive": "LOCAL_ONLY",
+    "backfill": false,
+    "batch_date": "2026-12-16",
+    "batch_id": "0fd45466bceb4f60ac0d0824c30be5f5",
+    "config_sha256": "178d613f6470f5f4ec3478b8a71ffa825d432dfc6737282df0eeb46119f044e3",
+    "corrections_sha256": null,
+    "finished_at": "2026-12-17T05:19:21.994545+00:00",
+    "inserted": 60,
+    "message": "Batch committed",
+    "reconciliation": "PASS",
+    "rejected_rows": 0,
+    "source_rows": 60,
+    "source_sha256": "e1629bf728e894fa08d2aa761739a487d8dbb7a109da7aa1a545db0d6276266c",
+    "started_at": "2026-12-17T05:19:21.925407+00:00",
+    "status": "SUCCESS",
+    "unchanged": 0,
+    "updated": 0,
+    "warehouse": {
+      "net_micro": 404740537500,
+      "profit_micro": 97925337500,
+      "transactions": 12060,
+      "units": 32249
+    }
+  },
+  "freshness": {
+    "expected_batch_date": "2026-12-16",
+    "latest_sale_date": "2026-12-16",
+    "status": "SUCCESS",
+    "fresh": true
+  },
+  "totals": {
+    "transactions": 12060,
+    "units": 32249,
+    "net_micro": 404740537500,
+    "profit_micro": 97925337500,
+    "revenue_nzd": "404740.54",
+    "profit_nzd": "97925.34"
+  },
+  "inventory": {
+    "snapshot_date": "2026-06-25",
+    "refreshed_from_daily_sales": false
+  }
+}

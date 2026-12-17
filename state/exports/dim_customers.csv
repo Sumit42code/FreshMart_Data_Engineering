@@ -1,0 +1,502 @@
+customer_id,customer_name,age_group,city,loyalty_member,registration_date
+CUS00000,Unknown Customer,Unknown,Unknown,No,
+CUS00001,Ava Martin,35-44,Tauranga,No,2022-06-03
+CUS00002,Charlotte Clark,65+,Dunedin,No,2022-06-14
+CUS00003,Grace Smith,55-64,Wellington,Yes,2024-09-26
+CUS00004,Lucas Lee,18-24,Dunedin,Yes,2023-08-12
+CUS00005,Ella Brown,65+,Wellington,Yes,2022-07-25
+CUS00006,Charlotte Martin,18-24,Christchurch,No,2022-04-05
+CUS00007,Sophie Brown,25-34,Dunedin,Yes,2024-02-07
+CUS00008,James Wilson,55-64,Dunedin,Yes,2022-12-15
+CUS00009,George Taylor,45-54,Christchurch,No,2024-10-16
+CUS00010,Liam Young,45-54,Christchurch,Yes,2023-06-07
+CUS00011,Ella Patel,55-64,Christchurch,No,2022-06-01
+CUS00012,Ella Clark,35-44,Hamilton,No,2023-05-28
+CUS00013,Jack Taylor,45-54,Tauranga,No,2024-09-16
+CUS00014,Liam Clark,65+,Dunedin,No,2023-08-28
+CUS00015,Noah Young,55-64,Napier,No,2022-01-17
+CUS00016,Amelia Taylor,65+,Hamilton,No,2023-04-17
+CUS00017,Jack Young,65+,Auckland,No,2022-10-08
+CUS00018,Noah Walker,35-44,Palmerston North,Yes,2024-06-21
+CUS00019,Charlotte Lee,45-54,Palmerston North,Yes,2023-08-28
+CUS00020,Grace Young,35-44,Christchurch,Yes,2022-09-28
+CUS00021,Ava Martin,35-44,Tauranga,Yes,2023-06-11
+CUS00022,Oliver Brown,25-34,Dunedin,No,2024-08-17
+CUS00023,Harper Smith,35-44,Wellington,No,2022-07-04
+CUS00024,Mia Walker,45-54,Tauranga,Yes,2024-01-25
+CUS00025,Ava Smith,55-64,Tauranga,Yes,2023-04-24
+CUS00026,Ella Young,65+,Christchurch,No,2022-05-10
+CUS00027,George Smith,18-24,Christchurch,No,2022-08-27
+CUS00028,Jack Taylor,55-64,Palmerston North,No,2022-08-26
+CUS00029,Amelia King,65+,Dunedin,Yes,2024-07-18
+CUS00030,Jack Clark,45-54,Dunedin,No,2024-04-29
+CUS00031,Amelia Taylor,45-54,Napier,Yes,2022-03-09
+CUS00032,Jack King,35-44,Tauranga,Yes,2024-01-13
+CUS00033,Mia Taylor,18-24,Napier,Yes,2024-03-26
+CUS00034,Liam Smith,35-44,Hamilton,Yes,2023-03-11
+CUS00035,Leo Wilson,55-64,Hamilton,Yes,2025-03-02
+CUS00036,Charlotte Martin,25-34,Auckland,No,2023-04-23
+CUS00037,George Anderson,35-44,Palmerston North,Yes,2022-10-24
+CUS00038,George Smith,35-44,Hamilton,No,2022-02-22
+CUS00039,James Singh,18-24,Palmerston North,No,2022-02-02
+CUS00040,Jack Lee,18-24,Napier,No,2024-12-13
+CUS00041,Aria Walker,18-24,Napier,Yes,2024-01-12
+CUS00042,Aria Singh,45-54,Auckland,Yes,2022-03-30
+CUS00043,Harper Williams,65+,Wellington,No,2024-09-07
+CUS00044,Oliver Young,18-24,Tauranga,Yes,2024-06-27
+CUS00045,George Singh,55-64,Tauranga,No,2022-05-15
+CUS00046,Isla Thompson,55-64,Dunedin,Yes,2024-12-22
+CUS00047,Grace Lee,25-34,Dunedin,No,2022-08-23
+CUS00048,Sophie Patel,45-54,Dunedin,No,2023-04-13
+CUS00049,Charlotte Williams,35-44,Christchurch,No,2022-07-14
+CUS00050,Ava Wilson,18-24,Wellington,Yes,2022-11-09
+CUS00051,Jack Lee,65+,Tauranga,Yes,2024-06-03
+CUS00052,Noah Walker,55-64,Tauranga,Yes,2025-02-13
+CUS00053,Amelia Clark,65+,Dunedin,Yes,2024-04-21
+CUS00054,Isla Patel,18-24,Hamilton,Yes,2023-08-13
+CUS00055,Lucas Clark,18-24,Tauranga,No,2024-09-14
+CUS00056,Mia Walker,25-34,Dunedin,Yes,2022-08-24
+CUS00057,Liam Brown,35-44,Christchurch,No,2023-07-02
+CUS00058,Liam Brown,25-34,Dunedin,Yes,2023-12-20
+CUS00059,Liam Wilson,65+,Hamilton,No,2022-10-18
+CUS00060,Ella Patel,25-34,Tauranga,No,2024-05-09
+CUS00061,Oliver Young,18-24,Palmerston North,Yes,2023-10-27
+CUS00062,Oliver Singh,45-54,Dunedin,No,2022-04-12
+CUS00063,Sophie Singh,25-34,Wellington,No,2024-06-24
+CUS00064,Jack Singh,65+,Napier,No,2024-05-30
+CUS00065,Lucas Williams,55-64,Auckland,Yes,2022-04-04
+CUS00066,Isla Taylor,25-34,Christchurch,No,2023-02-23
+CUS00067,Jack Smith,45-54,Dunedin,No,2023-11-03
+CUS00068,Harper Anderson,65+,Hamilton,No,2022-09-22
+CUS00069,Harper Clark,65+,Auckland,No,2022-05-28
+CUS00070,Ella Young,18-24,Tauranga,No,2022-02-08
+CUS00071,Harper Lee,65+,Dunedin,No,2025-03-20
+CUS00072,Harper Smith,35-44,Palmerston North,No,2022-08-24
+CUS00073,Oliver Williams,18-24,Hamilton,No,2024-01-12
+CUS00074,Aria Wilson,45-54,Christchurch,No,2024-03-31
+CUS00075,Charlotte Martin,25-34,Wellington,Yes,2023-03-30
+CUS00076,Aria Taylor,35-44,Tauranga,Yes,2024-12-22
+CUS00077,Jack Brown,35-44,Hamilton,Yes,2023-04-29
+CUS00078,Oliver Brown,65+,Napier,No,2022-11-10
+CUS00079,Ella King,55-64,Tauranga,No,2025-02-28
+CUS00080,Ella Wilson,45-54,Napier,No,2022-11-06
+CUS00081,Noah Patel,55-64,Wellington,No,2023-07-17
+CUS00082,Ella Smith,18-24,Tauranga,No,2024-08-03
+CUS00083,Oliver Walker,55-64,Dunedin,No,2022-06-07
+CUS00084,Grace Martin,65+,Auckland,No,2025-04-03
+CUS00085,Leo Patel,55-64,Napier,Yes,2025-03-16
+CUS00086,Ella Wilson,35-44,Wellington,Yes,2022-05-07
+CUS00087,Lucas Lee,45-54,Napier,Yes,2022-03-22
+CUS00088,Amelia Young,35-44,Dunedin,No,2024-01-16
+CUS00089,Noah Martin,65+,Christchurch,Yes,2023-11-24
+CUS00090,Jack Anderson,65+,Dunedin,No,2023-11-07
+CUS00091,George Patel,18-24,Palmerston North,No,2023-06-01
+CUS00092,Harper Brown,55-64,Wellington,No,2023-09-28
+CUS00093,Harper King,35-44,Palmerston North,Yes,2025-02-18
+CUS00094,Aria Patel,18-24,Tauranga,No,2024-05-17
+CUS00095,Leo Patel,45-54,Hamilton,Yes,2023-01-05
+CUS00096,George Wilson,35-44,Palmerston North,Yes,2022-10-09
+CUS00097,George Walker,45-54,Palmerston North,Yes,2023-11-21
+CUS00098,James Lee,45-54,Auckland,No,2023-01-06
+CUS00099,Lucas Thompson,55-64,Christchurch,No,2024-01-17
+CUS00100,Grace Taylor,35-44,Napier,Yes,2023-04-25
+CUS00101,Ella Thompson,35-44,Dunedin,No,2024-01-24
+CUS00102,Leo Martin,55-64,Palmerston North,No,2022-11-28
+CUS00103,Ava Clark,35-44,Wellington,Yes,2022-04-17
+CUS00104,Oliver Martin,25-34,Christchurch,No,2023-08-07
+CUS00105,George Clark,45-54,Wellington,Yes,2024-11-17
+CUS00106,Amelia Young,18-24,Dunedin,Yes,2024-07-12
+CUS00107,Aria Patel,25-34,Dunedin,Yes,2024-03-22
+CUS00108,Lucas Smith,35-44,Wellington,No,2024-02-07
+CUS00109,George Smith,35-44,Wellington,Yes,2022-10-27
+CUS00110,Ella Walker,18-24,Wellington,Yes,2024-08-18
+CUS00111,Leo Clark,25-34,Dunedin,Yes,2023-06-09
+CUS00112,Lucas Singh,18-24,Auckland,Yes,2023-08-14
+CUS00113,Ella Wilson,18-24,Napier,Yes,2024-05-09
+CUS00114,Lucas Lee,25-34,Christchurch,No,2024-11-21
+CUS00115,Amelia Taylor,55-64,Dunedin,Yes,2022-01-04
+CUS00116,Aria Patel,18-24,Auckland,No,2022-06-25
+CUS00117,Noah King,45-54,Tauranga,No,2024-08-20
+CUS00118,Amelia Martin,18-24,Tauranga,Yes,2022-02-03
+CUS00119,Charlotte Brown,18-24,Tauranga,No,2022-08-01
+CUS00120,Ella Lee,45-54,Palmerston North,Yes,2022-12-25
+CUS00121,Ella Smith,35-44,Hamilton,Yes,2022-05-10
+CUS00122,Noah Patel,35-44,Dunedin,No,2023-02-13
+CUS00123,Noah Martin,65+,Hamilton,No,2023-06-03
+CUS00124,Noah Clark,65+,Tauranga,No,2024-01-02
+CUS00125,Amelia Williams,45-54,Napier,No,2022-09-12
+CUS00126,James Thompson,65+,Napier,No,2023-11-26
+CUS00127,Mia Martin,18-24,Dunedin,Yes,2024-11-29
+CUS00128,James Anderson,35-44,Tauranga,Yes,2024-05-31
+CUS00129,Charlotte King,35-44,Christchurch,No,2022-06-13
+CUS00130,James Lee,45-54,Tauranga,No,2024-05-22
+CUS00131,Amelia Walker,45-54,Christchurch,Yes,2022-03-28
+CUS00132,Harper Patel,55-64,Palmerston North,Yes,2022-06-03
+CUS00133,Ella Smith,25-34,Wellington,Yes,2022-10-20
+CUS00134,Amelia Williams,55-64,Auckland,Yes,2024-01-21
+CUS00135,Amelia Patel,45-54,Wellington,Yes,2024-07-10
+CUS00136,Amelia Williams,35-44,Christchurch,Yes,2024-12-20
+CUS00137,Liam Lee,25-34,Napier,No,2022-08-21
+CUS00138,Jack Singh,35-44,Napier,Yes,2025-02-24
+CUS00139,Ava Taylor,18-24,Palmerston North,Yes,2023-08-08
+CUS00140,James Young,65+,Napier,Yes,2024-07-14
+CUS00141,Amelia Lee,18-24,Christchurch,No,2023-10-17
+CUS00142,James Martin,35-44,Hamilton,Yes,2022-11-19
+CUS00143,George Taylor,45-54,Auckland,No,2023-02-16
+CUS00144,Amelia Thompson,55-64,Palmerston North,Yes,2025-02-08
+CUS00145,Isla Williams,65+,Napier,No,2022-05-15
+CUS00146,Oliver Brown,35-44,Wellington,No,2024-04-18
+CUS00147,Aria Patel,25-34,Palmerston North,Yes,2024-08-12
+CUS00148,Aria Young,18-24,Wellington,Yes,2024-06-05
+CUS00149,James Brown,35-44,Hamilton,No,2023-09-15
+CUS00150,Isla Clark,18-24,Christchurch,Yes,2024-11-28
+CUS00151,Mia Brown,65+,Christchurch,Yes,2025-02-02
+CUS00152,James Walker,55-64,Palmerston North,Yes,2024-10-26
+CUS00153,Noah Clark,18-24,Wellington,Yes,2023-11-23
+CUS00154,Mia King,25-34,Dunedin,Yes,2025-03-27
+CUS00155,Grace Singh,65+,Christchurch,No,2024-10-16
+CUS00156,Harper Singh,45-54,Wellington,Yes,2023-05-17
+CUS00157,Ella Williams,45-54,Napier,Yes,2022-11-20
+CUS00158,George Patel,65+,Tauranga,No,2023-11-28
+CUS00159,George Martin,35-44,Wellington,No,2024-03-27
+CUS00160,Ella Wilson,35-44,Napier,Yes,2023-05-11
+CUS00161,Jack Smith,35-44,Dunedin,No,2022-10-16
+CUS00162,James Clark,35-44,Tauranga,Yes,2023-05-24
+CUS00163,Ava Anderson,45-54,Napier,No,2022-11-23
+CUS00164,Liam Wilson,45-54,Napier,Yes,2024-10-15
+CUS00165,Amelia Smith,18-24,Christchurch,No,2023-03-17
+CUS00166,Isla Anderson,18-24,Wellington,No,2024-08-21
+CUS00167,Mia Lee,35-44,Dunedin,No,2022-10-02
+CUS00168,Harper Smith,55-64,Hamilton,No,2022-04-03
+CUS00169,Isla Wilson,45-54,Napier,No,2025-02-07
+CUS00170,George Wilson,45-54,Tauranga,No,2022-09-01
+CUS00171,Amelia Martin,25-34,Hamilton,No,2025-02-16
+CUS00172,Noah Smith,18-24,Palmerston North,No,2024-10-21
+CUS00173,Aria Thompson,25-34,Palmerston North,No,2024-08-28
+CUS00174,James Williams,55-64,Christchurch,No,2023-10-15
+CUS00175,Aria Anderson,45-54,Christchurch,No,2024-11-04
+CUS00176,Amelia Patel,65+,Wellington,No,2022-02-04
+CUS00177,Isla Martin,65+,Auckland,No,2025-04-10
+CUS00178,Lucas Lee,18-24,Napier,Yes,2023-06-28
+CUS00179,Harper Brown,65+,Hamilton,Yes,2024-12-09
+CUS00180,Jack Taylor,18-24,Napier,No,2025-03-18
+CUS00181,George Williams,65+,Hamilton,No,2024-05-07
+CUS00182,Ava Clark,65+,Auckland,Yes,2024-10-24
+CUS00183,Leo Anderson,35-44,Napier,No,2024-11-28
+CUS00184,James Thompson,55-64,Tauranga,No,2023-10-05
+CUS00185,Ava Taylor,25-34,Christchurch,Yes,2023-06-26
+CUS00186,Isla Martin,35-44,Hamilton,No,2023-04-06
+CUS00187,Ava Patel,55-64,Christchurch,No,2023-10-12
+CUS00188,Grace Williams,45-54,Tauranga,Yes,2022-09-07
+CUS00189,Noah Singh,65+,Wellington,No,2023-08-18
+CUS00190,Mia Lee,45-54,Hamilton,Yes,2024-06-24
+CUS00191,Mia Young,55-64,Christchurch,Yes,2025-01-08
+CUS00192,Lucas Taylor,18-24,Hamilton,Yes,2022-08-12
+CUS00193,Jack Williams,35-44,Napier,Yes,2022-04-18
+CUS00194,Liam Anderson,25-34,Dunedin,No,2022-10-09
+CUS00195,Leo Martin,35-44,Tauranga,No,2024-09-04
+CUS00196,Oliver King,55-64,Hamilton,Yes,2022-05-02
+CUS00197,Sophie Young,25-34,Auckland,No,2022-12-25
+CUS00198,James Young,65+,Christchurch,Yes,2024-10-11
+CUS00199,Isla Walker,55-64,Wellington,No,2022-01-19
+CUS00200,Ella King,55-64,Napier,Yes,2023-08-06
+CUS00201,Ella Singh,25-34,Wellington,No,2024-10-29
+CUS00202,Ella King,35-44,Palmerston North,Yes,2022-11-29
+CUS00203,Isla Walker,65+,Hamilton,No,2023-11-22
+CUS00204,Sophie Anderson,35-44,Wellington,No,2024-04-10
+CUS00205,James Brown,45-54,Tauranga,Yes,2022-07-15
+CUS00206,Mia Williams,25-34,Napier,No,2022-01-14
+CUS00207,Isla Walker,65+,Auckland,No,2023-11-07
+CUS00208,Lucas Smith,65+,Wellington,No,2024-01-07
+CUS00209,James Williams,65+,Christchurch,Yes,2023-09-21
+CUS00210,Amelia Walker,25-34,Hamilton,Yes,2023-08-28
+CUS00211,George Thompson,65+,Tauranga,No,2024-09-06
+CUS00212,Ava Martin,55-64,Hamilton,Yes,2025-01-29
+CUS00213,Aria Thompson,55-64,Tauranga,Yes,2022-06-17
+CUS00214,Jack Smith,55-64,Auckland,Yes,2025-03-01
+CUS00215,Charlotte Clark,55-64,Napier,Yes,2022-12-03
+CUS00216,Ava Wilson,55-64,Napier,Yes,2023-02-25
+CUS00217,George Anderson,45-54,Napier,Yes,2024-07-17
+CUS00218,Ella King,35-44,Auckland,No,2025-02-18
+CUS00219,Liam Lee,25-34,Wellington,Yes,2023-06-06
+CUS00220,Amelia Lee,18-24,Auckland,Yes,2024-05-17
+CUS00221,Noah Singh,45-54,Palmerston North,Yes,2024-08-24
+CUS00222,Amelia Young,45-54,Napier,No,2024-05-10
+CUS00223,Oliver King,65+,Palmerston North,No,2024-02-09
+CUS00224,James Anderson,45-54,Wellington,Yes,2022-08-31
+CUS00225,Liam Singh,45-54,Dunedin,No,2022-01-08
+CUS00226,Lucas Thompson,35-44,Palmerston North,No,2023-04-16
+CUS00227,Jack Smith,65+,Dunedin,Yes,2023-01-22
+CUS00228,Leo Wilson,18-24,Auckland,No,2023-05-08
+CUS00229,Lucas Lee,18-24,Dunedin,No,2022-04-10
+CUS00230,Grace Taylor,18-24,Palmerston North,No,2023-04-25
+CUS00231,Charlotte Walker,55-64,Tauranga,Yes,2023-04-25
+CUS00232,George King,55-64,Hamilton,No,2023-09-11
+CUS00233,Mia Smith,55-64,Palmerston North,No,2023-09-08
+CUS00234,Ava Smith,35-44,Dunedin,No,2025-02-12
+CUS00235,Sophie Brown,35-44,Dunedin,Yes,2024-05-02
+CUS00236,Ava Taylor,25-34,Christchurch,Yes,2025-01-06
+CUS00237,Noah Anderson,45-54,Dunedin,Yes,2024-08-06
+CUS00238,Lucas Singh,25-34,Tauranga,Yes,2024-03-06
+CUS00239,Amelia Wilson,55-64,Hamilton,Yes,2024-07-10
+CUS00240,Harper King,55-64,Auckland,Yes,2023-07-04
+CUS00241,Grace Taylor,45-54,Hamilton,No,2023-01-21
+CUS00242,Liam Taylor,25-34,Wellington,No,2023-09-13
+CUS00243,Leo Williams,25-34,Tauranga,No,2023-05-12
+CUS00244,Ella Anderson,65+,Tauranga,No,2024-02-19
+CUS00245,Amelia Anderson,45-54,Napier,Yes,2023-06-20
+CUS00246,Charlotte Young,25-34,Tauranga,No,2024-08-19
+CUS00247,Noah Walker,25-34,Palmerston North,Yes,2024-04-27
+CUS00248,Grace Young,55-64,Dunedin,No,2023-06-19
+CUS00249,Leo Patel,25-34,Dunedin,Yes,2022-11-09
+CUS00250,Grace King,65+,Tauranga,No,2024-10-19
+CUS00251,Ava Thompson,25-34,Tauranga,Yes,2024-09-27
+CUS00252,Grace Thompson,25-34,Auckland,Yes,2022-10-14
+CUS00253,Noah Martin,18-24,Dunedin,Yes,2022-06-02
+CUS00254,Oliver Lee,25-34,Auckland,Yes,2023-04-19
+CUS00255,Ella Patel,18-24,Napier,No,2024-11-01
+CUS00256,Liam Anderson,55-64,Dunedin,Yes,2022-02-02
+CUS00257,Aria Lee,35-44,Christchurch,Yes,2022-02-04
+CUS00258,Sophie Martin,25-34,Wellington,Yes,2024-10-25
+CUS00259,George Taylor,25-34,Christchurch,No,2024-12-09
+CUS00260,Harper Wilson,35-44,Dunedin,No,2023-07-02
+CUS00261,Lucas Lee,25-34,Christchurch,Yes,2025-03-03
+CUS00262,Oliver Williams,45-54,Dunedin,No,2022-03-06
+CUS00263,Liam Lee,25-34,Wellington,No,2022-04-25
+CUS00264,Charlotte Walker,18-24,Auckland,Yes,2024-06-07
+CUS00265,Ava Singh,18-24,Wellington,No,2023-03-09
+CUS00266,Noah Brown,35-44,Auckland,Yes,2025-01-17
+CUS00267,Harper Young,18-24,Christchurch,Yes,2022-10-23
+CUS00268,Lucas Walker,45-54,Tauranga,No,2025-02-28
+CUS00269,Oliver Anderson,65+,Tauranga,Yes,2022-10-14
+CUS00270,Sophie Taylor,18-24,Tauranga,No,2022-07-20
+CUS00271,Liam King,35-44,Napier,No,2023-10-31
+CUS00272,Amelia Anderson,45-54,Dunedin,Yes,2023-04-13
+CUS00273,Harper Wilson,55-64,Christchurch,Yes,2025-04-14
+CUS00274,Oliver Singh,25-34,Dunedin,Yes,2022-05-31
+CUS00275,Charlotte Patel,18-24,Wellington,Yes,2024-03-08
+CUS00276,Ella Patel,35-44,Wellington,Yes,2023-09-24
+CUS00277,James Williams,45-54,Dunedin,Yes,2022-06-28
+CUS00278,Oliver Patel,55-64,Wellington,No,2022-02-23
+CUS00279,Liam Singh,45-54,Dunedin,Yes,2024-02-28
+CUS00280,Lucas Walker,55-64,Palmerston North,No,2025-02-19
+CUS00281,George Singh,35-44,Christchurch,No,2022-12-14
+CUS00282,Oliver Brown,45-54,Christchurch,No,2022-10-26
+CUS00283,Ava Martin,18-24,Tauranga,No,2023-09-06
+CUS00284,Ava Walker,55-64,Hamilton,No,2023-05-21
+CUS00285,George Singh,18-24,Dunedin,No,2022-08-08
+CUS00286,Charlotte Thompson,35-44,Dunedin,Yes,2024-02-18
+CUS00287,Charlotte Walker,65+,Hamilton,No,2023-09-08
+CUS00288,James Williams,35-44,Christchurch,No,2023-10-06
+CUS00289,Lucas Patel,45-54,Christchurch,No,2025-03-25
+CUS00290,Jack Young,55-64,Hamilton,Yes,2024-01-18
+CUS00291,Liam Lee,45-54,Hamilton,No,2025-01-31
+CUS00292,Oliver Clark,45-54,Napier,Yes,2023-08-20
+CUS00293,Lucas Singh,65+,Palmerston North,No,2023-09-13
+CUS00294,Oliver Thompson,55-64,Napier,Yes,2024-02-12
+CUS00295,Aria Young,65+,Dunedin,Yes,2024-12-30
+CUS00296,Grace Walker,65+,Wellington,Yes,2024-01-07
+CUS00297,Amelia Brown,65+,Auckland,Yes,2023-05-24
+CUS00298,Sophie Wilson,18-24,Wellington,No,2023-11-11
+CUS00299,Aria Lee,55-64,Hamilton,No,2023-03-31
+CUS00300,Harper Thompson,65+,Palmerston North,No,2024-02-06
+CUS00301,Ava Wilson,35-44,Dunedin,Yes,2022-02-20
+CUS00302,George Patel,35-44,Tauranga,No,2022-08-26
+CUS00303,Aria Thompson,35-44,Napier,Yes,2023-02-28
+CUS00304,Ella Patel,18-24,Christchurch,Yes,2024-06-16
+CUS00305,Liam Clark,35-44,Wellington,Yes,2022-08-24
+CUS00306,Aria Brown,55-64,Palmerston North,No,2023-05-15
+CUS00307,Sophie Thompson,25-34,Dunedin,Yes,2025-02-20
+CUS00308,Sophie Williams,18-24,Hamilton,No,2023-01-17
+CUS00309,Harper Smith,65+,Hamilton,Yes,2024-05-29
+CUS00310,Oliver Walker,18-24,Palmerston North,No,2023-07-25
+CUS00311,Leo Thompson,18-24,Christchurch,No,2023-10-30
+CUS00312,Charlotte Walker,45-54,Dunedin,Yes,2024-12-16
+CUS00313,Amelia Clark,45-54,Palmerston North,No,2023-12-14
+CUS00314,George Patel,18-24,Hamilton,No,2022-06-23
+CUS00315,James Patel,65+,Palmerston North,No,2022-08-28
+CUS00316,George Walker,45-54,Dunedin,Yes,2024-05-06
+CUS00317,Grace Lee,65+,Palmerston North,Yes,2024-09-23
+CUS00318,Isla Brown,25-34,Tauranga,No,2024-09-29
+CUS00319,Amelia Smith,45-54,Palmerston North,Yes,2022-04-20
+CUS00320,Grace Anderson,65+,Napier,No,2024-02-26
+CUS00321,Sophie Lee,45-54,Napier,Yes,2024-10-04
+CUS00322,Liam Martin,25-34,Christchurch,Yes,2022-06-19
+CUS00323,Lucas Anderson,35-44,Palmerston North,No,2023-07-17
+CUS00324,Ava Anderson,55-64,Wellington,Yes,2025-03-04
+CUS00325,Grace Clark,35-44,Auckland,No,2023-07-03
+CUS00326,Leo Williams,18-24,Hamilton,No,2025-01-23
+CUS00327,Ella Singh,35-44,Wellington,No,2022-03-08
+CUS00328,Lucas Taylor,65+,Tauranga,No,2022-08-29
+CUS00329,George Martin,25-34,Hamilton,Yes,2022-12-06
+CUS00330,Amelia Anderson,35-44,Palmerston North,No,2025-03-13
+CUS00331,Isla Walker,35-44,Wellington,Yes,2023-08-23
+CUS00332,Noah Singh,65+,Palmerston North,Yes,2024-04-22
+CUS00333,George Lee,35-44,Hamilton,No,2023-05-27
+CUS00334,George Walker,65+,Christchurch,No,2024-09-29
+CUS00335,Ella Wilson,65+,Wellington,No,2024-02-08
+CUS00336,Mia Lee,35-44,Napier,No,2024-11-21
+CUS00337,Liam Clark,65+,Wellington,No,2023-11-02
+CUS00338,Oliver Martin,55-64,Dunedin,Yes,2024-01-04
+CUS00339,Leo Thompson,35-44,Tauranga,No,2024-05-29
+CUS00340,Grace Walker,25-34,Napier,No,2023-11-23
+CUS00341,Noah Wilson,65+,Napier,Yes,2022-04-10
+CUS00342,James Thompson,45-54,Auckland,No,2022-09-12
+CUS00343,George Young,65+,Christchurch,Yes,2023-02-19
+CUS00344,Oliver King,35-44,Christchurch,Yes,2023-07-16
+CUS00345,James Smith,45-54,Christchurch,Yes,2024-02-01
+CUS00346,Oliver Lee,18-24,Auckland,Yes,2024-05-29
+CUS00347,Oliver Brown,55-64,Hamilton,No,2024-09-03
+CUS00348,Liam Lee,35-44,Wellington,No,2022-01-20
+CUS00349,Ava Wilson,25-34,Dunedin,Yes,2022-09-28
+CUS00350,Jack Patel,35-44,Wellington,Yes,2022-07-29
+CUS00351,George King,65+,Palmerston North,Yes,2024-02-23
+CUS00352,Liam Walker,65+,Palmerston North,No,2024-12-22
+CUS00353,Leo King,65+,Palmerston North,No,2023-12-21
+CUS00354,Leo Wilson,18-24,Palmerston North,Yes,2024-06-25
+CUS00355,Amelia Williams,35-44,Palmerston North,Yes,2024-02-26
+CUS00356,Oliver Taylor,55-64,Christchurch,Yes,2023-07-22
+CUS00357,Leo Anderson,55-64,Hamilton,No,2023-09-10
+CUS00358,Noah Martin,25-34,Napier,No,2023-08-29
+CUS00359,Lucas Thompson,65+,Wellington,Yes,2022-08-19
+CUS00360,Charlotte Brown,45-54,Dunedin,Yes,2024-01-10
+CUS00361,James Martin,45-54,Wellington,Yes,2025-01-23
+CUS00362,Liam Singh,25-34,Auckland,Yes,2022-05-19
+CUS00363,Aria Singh,65+,Dunedin,No,2024-03-26
+CUS00364,Oliver King,55-64,Palmerston North,No,2024-04-03
+CUS00365,Isla Wilson,55-64,Hamilton,Yes,2022-06-21
+CUS00366,Charlotte Williams,55-64,Palmerston North,No,2025-01-03
+CUS00367,Lucas Smith,25-34,Wellington,No,2024-06-14
+CUS00368,Ella Walker,55-64,Auckland,No,2022-08-26
+CUS00369,Jack Smith,65+,Palmerston North,Yes,2022-12-26
+CUS00370,Ava Patel,55-64,Christchurch,Yes,2022-12-02
+CUS00371,George Lee,35-44,Wellington,Yes,2024-02-01
+CUS00372,Sophie Singh,55-64,Wellington,No,2023-11-18
+CUS00373,Oliver Thompson,45-54,Tauranga,Yes,2025-03-26
+CUS00374,James Patel,25-34,Christchurch,Yes,2024-10-20
+CUS00375,Jack Taylor,65+,Auckland,Yes,2025-03-21
+CUS00376,Lucas Smith,45-54,Tauranga,No,2022-01-26
+CUS00377,James Young,18-24,Dunedin,Yes,2022-11-04
+CUS00378,Lucas Williams,65+,Tauranga,No,2023-10-22
+CUS00379,Amelia Wilson,55-64,Auckland,Yes,2022-06-09
+CUS00380,Aria Smith,45-54,Wellington,No,2023-04-03
+CUS00381,Isla Patel,18-24,Napier,Yes,2023-08-02
+CUS00382,Leo Singh,55-64,Christchurch,Yes,2024-01-26
+CUS00383,Amelia Walker,45-54,Hamilton,Yes,2024-08-08
+CUS00384,Liam Young,45-54,Auckland,Yes,2022-11-05
+CUS00385,Amelia King,65+,Auckland,No,2025-01-14
+CUS00386,Harper Clark,65+,Christchurch,Yes,2022-01-03
+CUS00387,Aria Taylor,45-54,Napier,Yes,2023-02-25
+CUS00388,Mia Wilson,18-24,Hamilton,No,2022-10-19
+CUS00389,Ella Lee,18-24,Wellington,Yes,2024-02-02
+CUS00390,Oliver Walker,55-64,Auckland,No,2024-03-18
+CUS00391,Lucas Singh,35-44,Tauranga,No,2022-09-25
+CUS00392,Charlotte Thompson,35-44,Hamilton,Yes,2023-10-31
+CUS00393,George Martin,55-64,Palmerston North,Yes,2023-02-20
+CUS00394,James Thompson,45-54,Tauranga,No,2022-08-05
+CUS00395,Grace Patel,25-34,Napier,No,2022-09-05
+CUS00396,Mia Clark,18-24,Wellington,Yes,2024-08-06
+CUS00397,Noah Taylor,35-44,Palmerston North,Yes,2023-09-16
+CUS00398,Amelia Williams,55-64,Auckland,No,2023-05-24
+CUS00399,James Smith,45-54,Napier,Yes,2023-06-17
+CUS00400,Ella Wilson,25-34,Wellington,Yes,2022-07-13
+CUS00401,Lucas Brown,25-34,Dunedin,No,2022-05-07
+CUS00402,Mia Young,18-24,Auckland,Yes,2022-06-22
+CUS00403,Ella Martin,25-34,Wellington,No,2023-02-09
+CUS00404,Noah Thompson,18-24,Palmerston North,No,2022-09-08
+CUS00405,Ava Smith,45-54,Dunedin,Yes,2024-03-19
+CUS00406,Leo Young,25-34,Christchurch,No,2023-12-26
+CUS00407,George Smith,55-64,Hamilton,No,2024-07-02
+CUS00408,Sophie Young,55-64,Napier,Yes,2024-10-18
+CUS00409,Mia Williams,25-34,Dunedin,Yes,2022-06-29
+CUS00410,Lucas King,55-64,Auckland,No,2024-12-12
+CUS00411,Ava Anderson,45-54,Tauranga,No,2024-01-06
+CUS00412,Mia Brown,18-24,Tauranga,Yes,2024-03-06
+CUS00413,Mia Smith,45-54,Tauranga,Yes,2022-03-02
+CUS00414,Jack Taylor,65+,Hamilton,No,2022-11-23
+CUS00415,Noah Martin,25-34,Dunedin,No,2024-12-28
+CUS00416,James Taylor,55-64,Tauranga,No,2022-12-22
+CUS00417,Amelia Walker,55-64,Palmerston North,Yes,2022-02-27
+CUS00418,Grace Singh,25-34,Napier,Yes,2024-10-05
+CUS00419,Noah Taylor,55-64,Hamilton,Yes,2022-07-04
+CUS00420,Ava Smith,35-44,Hamilton,Yes,2024-12-14
+CUS00421,James Young,35-44,Auckland,Yes,2023-11-29
+CUS00422,George Martin,18-24,Tauranga,Yes,2022-10-30
+CUS00423,Harper Walker,18-24,Tauranga,No,2024-02-05
+CUS00424,George Brown,65+,Dunedin,No,2023-10-23
+CUS00425,James Lee,55-64,Tauranga,Yes,2023-10-12
+CUS00426,Harper Singh,65+,Christchurch,Yes,2022-12-26
+CUS00427,Liam Lee,55-64,Dunedin,Yes,2022-12-30
+CUS00428,Charlotte Young,55-64,Hamilton,Yes,2023-01-08
+CUS00429,George Patel,65+,Wellington,Yes,2024-10-13
+CUS00430,Charlotte Brown,65+,Wellington,No,2023-12-12
+CUS00431,Liam Singh,25-34,Hamilton,Yes,2024-07-03
+CUS00432,Mia Martin,18-24,Auckland,Yes,2023-12-19
+CUS00433,Ella Lee,45-54,Palmerston North,No,2024-03-01
+CUS00434,Harper Patel,55-64,Dunedin,Yes,2024-10-06
+CUS00435,Lucas Brown,45-54,Wellington,Yes,2024-09-08
+CUS00436,Liam Patel,35-44,Wellington,Yes,2023-08-27
+CUS00437,James Young,45-54,Palmerston North,Yes,2023-12-02
+CUS00438,Oliver Patel,55-64,Napier,Yes,2025-01-25
+CUS00439,James Walker,45-54,Palmerston North,Yes,2024-06-02
+CUS00440,Charlotte Taylor,25-34,Dunedin,No,2022-07-27
+CUS00441,Isla Taylor,18-24,Christchurch,No,2023-07-31
+CUS00442,Grace Clark,45-54,Palmerston North,Yes,2025-03-16
+CUS00443,Liam Williams,18-24,Christchurch,No,2024-01-09
+CUS00444,Jack Smith,25-34,Palmerston North,No,2023-02-13
+CUS00445,Ava Clark,18-24,Christchurch,No,2022-06-17
+CUS00446,Ava Young,65+,Christchurch,No,2024-08-22
+CUS00447,Harper Brown,35-44,Dunedin,No,2025-01-19
+CUS00448,Ella Smith,35-44,Napier,No,2023-01-18
+CUS00449,Lucas Clark,35-44,Auckland,Yes,2023-06-24
+CUS00450,Oliver King,35-44,Dunedin,Yes,2022-07-18
+CUS00451,Noah Clark,45-54,Dunedin,No,2025-02-07
+CUS00452,Lucas Thompson,35-44,Wellington,No,2025-03-18
+CUS00453,Aria Walker,55-64,Palmerston North,Yes,2022-03-13
+CUS00454,James Brown,25-34,Hamilton,Yes,2024-07-08
+CUS00455,Sophie Wilson,65+,Dunedin,Yes,2022-03-29
+CUS00456,Mia Patel,65+,Wellington,Yes,2022-10-30
+CUS00457,Grace Williams,55-64,Tauranga,No,2024-03-05
+CUS00458,Ella Young,18-24,Dunedin,Yes,2024-11-30
+CUS00459,George Brown,55-64,Wellington,Yes,2024-04-28
+CUS00460,Jack Martin,35-44,Tauranga,No,2025-02-26
+CUS00461,Harper King,45-54,Napier,Yes,2023-06-25
+CUS00462,Mia Williams,25-34,Dunedin,Yes,2022-12-19
+CUS00463,Charlotte Lee,25-34,Auckland,No,2024-03-21
+CUS00464,Amelia Smith,35-44,Christchurch,No,2023-07-05
+CUS00465,Ava Clark,65+,Wellington,Yes,2023-07-29
+CUS00466,Isla Lee,45-54,Tauranga,No,2022-10-03
+CUS00467,Oliver Taylor,45-54,Hamilton,No,2024-05-03
+CUS00468,Aria Clark,35-44,Auckland,Yes,2024-09-19
+CUS00469,Isla Lee,55-64,Dunedin,Yes,2022-05-15
+CUS00470,Liam Brown,25-34,Hamilton,Yes,2024-12-09
+CUS00471,Noah Thompson,18-24,Tauranga,Yes,2023-05-26
+CUS00472,Amelia Clark,45-54,Dunedin,Yes,2023-07-16
+CUS00473,Lucas Patel,45-54,Napier,Yes,2022-03-04
+CUS00474,Grace Patel,35-44,Palmerston North,No,2024-08-29
+CUS00475,Isla Smith,45-54,Auckland,Yes,2022-07-05
+CUS00476,Leo Clark,25-34,Hamilton,Yes,2025-03-17
+CUS00477,Sophie Anderson,18-24,Auckland,No,2023-07-06
+CUS00478,James Walker,18-24,Hamilton,No,2022-09-28
+CUS00479,Mia Williams,45-54,Tauranga,No,2023-09-18
+CUS00480,Leo Thompson,35-44,Dunedin,Yes,2023-06-01
+CUS00481,Aria King,35-44,Christchurch,No,2022-01-16
+CUS00482,Ava Wilson,35-44,Christchurch,No,2022-08-10
+CUS00483,Mia King,65+,Christchurch,Yes,2023-07-22
+CUS00484,Aria Martin,25-34,Auckland,No,2022-11-04
+CUS00485,George Lee,18-24,Napier,No,2023-10-17
+CUS00486,Sophie Williams,45-54,Auckland,Yes,2023-06-16
+CUS00487,Lucas King,55-64,Napier,No,2023-12-04
+CUS00488,Isla Clark,25-34,Palmerston North,No,2024-11-04
+CUS00489,Ava Brown,65+,Christchurch,Yes,2022-07-19
+CUS00490,Oliver Taylor,35-44,Hamilton,No,2023-11-19
+CUS00491,Charlotte Patel,35-44,Christchurch,No,2024-05-11
+CUS00492,Ava Smith,65+,Wellington,No,2022-08-30
+CUS00493,Aria Wilson,65+,Dunedin,No,2023-02-03
+CUS00494,Noah Clark,25-34,Palmerston North,Yes,2024-04-26
+CUS00495,Sophie Walker,45-54,Palmerston North,No,2023-12-03
+CUS00496,Oliver Thompson,35-44,Palmerston North,No,2023-01-05
+CUS00497,Liam Thompson,35-44,Hamilton,Yes,2022-04-29
+CUS00498,James Thompson,18-24,Palmerston North,No,2025-03-26
+CUS00499,Harper Williams,45-54,Dunedin,Yes,2024-05-29
+CUS00500,Grace Taylor,65+,Tauranga,Yes,2022-03-19

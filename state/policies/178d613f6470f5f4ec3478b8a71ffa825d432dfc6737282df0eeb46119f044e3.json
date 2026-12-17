@@ -1,0 +1,1 @@
+{"header_aliases":{},"lookback_days":7,"max_reject_fraction":0.1,"payment_mapping":"../reference/Data/mappings/payment_method_mapping.csv","payments":{"CASH":"Cash","Cash":"Cash","Credit Card":"Credit Card","Credit card":"Credit Card","EFTPOS":"EFTPOS","Mobile Pay":"Mobile Pay","MobilePay":"Mobile Pay","eftpos":"EFTPOS"}}

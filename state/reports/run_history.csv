@@ -1,0 +1,3 @@
+batch_id,batch_date,status,source_rows,accepted_rows,rejected_rows,inserted,updated,unchanged,reconciliation,started_at,finished_at
+0fd45466bceb4f60ac0d0824c30be5f5,2026-12-16,SUCCESS,60,60,0,60,0,0,PASS,2026-12-17T05:19:21.925407+00:00,2026-12-17T05:19:21.994545+00:00
+bootstrap-v1,2026-06-30,SUCCESS,12000,12000,0,12000,0,0,PASS,2026-12-17T05:19:21.458087+00:00,2026-12-17T05:19:21.897859+00:00
