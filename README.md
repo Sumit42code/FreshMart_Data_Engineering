@@ -30,10 +30,11 @@ Use `python3` instead of `py` on Linux/macOS. The SQLite demo has no third-party
 | Scheduling | GitHub Actions daily workflow; durable synthetic SQLite state on an isolated branch, or hosted PostgreSQL |
 | Optional cloud | Azure Blob immutable-upload adapter, mocked SDK contract test, Bicep storage template |
 
-The project code and local integration evidence are supplied. A live GitHub schedule, hosted database, Azure deployment and Power BI publication are account activation steps, not claimed deployments.
+The GitHub daily schedule has been activated and verified with an initial run and a successful state-restoring replay. See `docs/LIVE_STATUS.md` for actual run links and measured results. The live lab uses persistent SQLite; PostgreSQL/dbt are verified in CI. Hosted PostgreSQL, Azure deployment and Power BI publication remain optional account setup.
 
 ## Read next
 
+- `docs/LIVE_STATUS.md` — measured GitHub results and the latest morning report.
 - `docs/ARCHITECTURE.md` — data flow, warehouse grain and scope.
 - `docs/BUSINESS_RULES.md` — explicit quality and monetary rules.
 - `docs/GITHUB_SETUP.md` — daily runs while the laptop is off.

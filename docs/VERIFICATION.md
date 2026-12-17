@@ -1,6 +1,6 @@
 # Verification record — 17 December 2026
 
-These are measured local results, not claims of a live cloud deployment. Machine-readable evidence and full successful logs are in `examples/completed_run/`.
+The original local evidence is in `examples/completed_run/`. GitHub deployment was subsequently activated and verified on 17 December 2026; actual run links and cloud results are in `LIVE_STATUS.md` and `examples/cloud_verification/results.json`.
 
 | Check | Observed result |
 |---|---|
@@ -20,13 +20,13 @@ These are measured local results, not claims of a live cloud deployment. Machine
 
 The behavior tests include numeric/FK/date/schema failures, identical/conflicting duplicates, custom payment categories including EFTPOS, bounded HTTP retries, pagination faults, transaction rollback, original-byte recovery from database storage and expected-date freshness.
 
-The implementation verification environment used Python 3.12, psycopg 3.3.10, dbt-core 1.12.8, dbt-postgres 1.11.0, azure-storage-blob 12.31.1 and azure-identity 1.27.1. The supplied CI targets Python 3.13 with PostgreSQL 17. Neither Windows Python 3.13.7 nor the remote GitHub runner has been executed in this session; the standard-library demo is intended for the user's existing Python installation.
+Initial implementation verification used Python 3.12, psycopg 3.3.10, dbt-core 1.12.8, dbt-postgres 1.11.0, azure-storage-blob 12.31.1 and azure-identity 1.27.1. GitHub CI then passed on Python 3.13.18 and PostgreSQL 17: all 45 Python tests, both full demos and all 21 dbt data tests passed. The owner also reported a successful full demo on Windows Python 3.13.7.
 
 dbt SQL was executed against PostgreSQL, not inferred from successful SQLite tests. Its `run_results.json` summary is included as evidence. The full build log lists all model/test outcomes. The complete project ZIP is also extracted into a clean temporary directory and its default demo is run as a packaging smoke test; the result is recorded alongside these files.
 
 ## Remaining activation and operational limits
 
-- GitHub workflows must be committed to a default branch and enabled; no remote workflow has run yet.
+- GitHub workflows are active on main. The initial daily run and a subsequent replay both succeeded; the replay restored durable state without duplicate sales.
 - Hosted PostgreSQL and Azure need account-specific configuration; neither was provisioned.
 - The Bicep file is supplied but has not been compiled/deployed against Azure in this session.
 - Power BI sources/measures are prepared; the user's existing PBIX and Power BI Service settings were not changed.
