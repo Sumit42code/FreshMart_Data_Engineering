@@ -1,0 +1,10 @@
+store_id,store_name,city,region,store_size
+ST001,FreshMart Auckland,Auckland,Auckland,Large
+ST002,FreshMart Wellington,Wellington,Wellington,Small
+ST003,FreshMart Palmerston North,Palmerston North,Manawatū-Whanganui,Small
+ST004,FreshMart Hamilton,Hamilton,Waikato,Large
+ST005,FreshMart Christchurch,Christchurch,Canterbury,Medium
+ST006,FreshMart Tauranga,Tauranga,Bay of Plenty,Small
+ST007,FreshMart Dunedin,Dunedin,Otago,Small
+ST008,FreshMart Napier,Napier,Hawke's Bay,Small
+

@@ -1,0 +1,2 @@
+batch_id,row_number,transaction_id,reason,payload
+86d85a9fbf024009a7fba66d823f6b9a,1,DE20261214-000001,unit_price: invalid number,"{""customer_id"":""CUS00048"",""customer_missing_flag"":""No"",""discount"":""0.0500"",""discount_missing_flag"":""No"",""payment_method"":""Mobile Pay"",""price_outlier_flag"":""No"",""product_id"":""PRD0024"",""quantity"":""3"",""store_id"":""ST007"",""transaction_date"":""2026-12-14"",""transaction_id"":""DE20261214-000001"",""unit_price"":""""}"

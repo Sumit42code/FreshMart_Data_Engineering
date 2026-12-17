@@ -1,13 +1,12 @@
 {
-  "version": "1.0.1-pending-data",
+  "version": "1.0.2",
   "files": {
     ".env.example": "ad1663d770699c0b74ae0f425d4be4cd04dcf9d02787296b9f3d2a69943235e9",
-    ".github/pending-workflows/ci.yml": "a89ca6fa1f4a9903a39ff915ae5e19516704f145e82384ca9c2c8fd228612885",
-    ".github/pending-workflows/overnight.yml": "f1689c78d4ec2c10390e50aa3301af4109214f1aff4ac3be0892d3b8a326957f",
+    ".github/workflows/ci.yml": "a89ca6fa1f4a9903a39ff915ae5e19516704f145e82384ca9c2c8fd228612885",
+    ".github/workflows/overnight.yml": "f1689c78d4ec2c10390e50aa3301af4109214f1aff4ac3be0892d3b8a326957f",
     ".gitignore": "66990dda48c6d3193388f588b7d57cf1ad49899e6f4e2aa96c4f2763ce3bb59a",
-    "README.md": "5623ffcd46ab6d3398203916f4f103c00baa185241e02a7d45f4bca9cc618ee1",
-    "SETUP_STATUS.md": "9fdfc8eb9f64acbea7542048d12c165bcab9d3d3728097f9d9a72359e3414291",
-    "START_HERE.md": "d1e96b947366077b21563fd59a088b1954521d1d66504e5bc5701f58621560c2",
+    "README.md": "188cdc91e0ce0eb4c58a26f9ee76f0b8acacdd4e78b530bb8aabdaea2b28ed20",
+    "START_HERE.md": "6697d931540943c375151c37e66c8191f2b3288da9ce09cab11dc904aec05065",
     "compose.yaml": "3f87992588f3866d556ca9b31e01851b42e14e020ab6acd433a5cc1f992a3333",
     "config/pipeline.json": "dddd64f2729dd0ad832275a24ce241ec67bdcf2688103dd5d46ce942b3515768",
     "config/schema_alias_example.json": "03dba6f82ce0ab53f97d8bc14660338f7719550ef515d52cccdb1ba18d5fdacc",
@@ -47,6 +46,8 @@
     "examples/completed_run/postgres_demo.txt": "8836426e37889d992521b5c210d16328b1ce325a616cd5e341eecf84ef41d3fa",
     "examples/completed_run/postgres_reconciliation.json": "9c58f43f549f0221fb7c9685c4bd984be3ff724eb6f01ff98f88fb7e12c51c32",
     "examples/completed_run/python_tests.txt": "0fc37dcd863ce6cfbb4664c7d402523b6b62088e0a530f669ee2455dfee82671",
+    "examples/completed_run/rejects.csv": "cd3c93acf90f0ede1f300978758a04da2e687a9e677026853e51907fd6905d3b",
+    "examples/completed_run/run_history.csv": "31581e50ecc33ff63b673bb11c30e9e4c2c5fa006acf17b31d2e456cb3e2daa6",
     "examples/completed_run/sqlite_demo_result.json": "674717f1dfc17945a2eddcd2cd8f7c993717739a15a0bdb9f710d8389b00bbab",
     "freshmart/__init__.py": "a82ec7dff42f3770f6f203a74bd7894e52cb229c8263da9658e296476a93e2ef",
     "freshmart/cli.py": "9dc2b599227a66929553ab26350619ba4e76d3ff23d4e027a68272ccf4874434",
@@ -58,6 +59,14 @@
     "freshmart/warehouse.py": "41104e25ff7ae36f301d42139a37e5c5367396ccc47b6b814aa3496da614c040",
     "infra/azure_storage.bicep": "40a201c7687be56a1583c20cc55acbad875f04fffaeea5e9dd7dfc3c2755e9a0",
     "learning/01_inspect_sales.py": "584f96dea710ea189dde71c8f044d139a499259fe835d6fd14febc4991dc4b5e",
+    "learning/examples/sales_preview.csv": "84027707b9c3bf6cc0c568ffe1f520e43332bf207340a738fc997d6786717264",
+    "reference/Data/cleaned_Data/customers_clean.csv": "4d8e34d532c591a388cbff872c41e4fea5b7e3f92e82cd0d381a101bf5dc4223",
+    "reference/Data/cleaned_Data/inventory_clean.csv": "0ee7e2adc218405fb4ba7d0dce3fc87a92afa739500096b89f62266368c21249",
+    "reference/Data/cleaned_Data/products_clean.csv": "4853220997b389dafbba005c9d432ad16670559b710175811a8a8ad1907339fe",
+    "reference/Data/cleaned_Data/sales_clean.csv": "58865fba779f20d3dd7c5ae83b9cd1711b148268f7c585001056817736b144d3",
+    "reference/Data/cleaned_Data/stores_clean.csv": "ea9ecfc65389b4a3796dd8487f225e61003393fd5a70fd16d85f7ad62a4db077",
+    "reference/Data/cleaned_Data/suppliers_clean.csv": "807178d711177703523fbc0365ae359c7331af0c845f573bf39059d8ce3fa3bf",
+    "reference/Data/mappings/payment_method_mapping.csv": "55eb44a59f3b5d4436ff1c4b049b8305d8f0794ef5762459640875a3b9e580bf",
     "reference/SOURCE_MANIFEST.json": "c0efadb3ac911c12edd434971c3ecdd9abe95e0ea2f142a3b86f14f90bf70491",
     "reference/SQL/07_create_views.sql": "78ddadaf0694e2167cb8d7ce10c4bbaaa4a5e83e3c094e6986086769bee035f9",
     "requirements-azure.txt": "0252bb738143e4aaf85ac1a80b06ef7b78a1ff894ff68d9b1f141bededa583e2",
@@ -69,17 +78,5 @@
     "tests/test_external_contracts.py": "1ce68cfef0544495c4b86a5023164bba14b3123e94f116e4881469aafc2f6459",
     "tests/test_pipeline.py": "cf5b3111c40a659019bffee30118cc49a19742bce03279688151c5fd33a400e7",
     "tests/test_state.py": "870d052f24c9a4b9895c03afb061e9e4eeb4fa64bb5420a761d7a225a49eacff"
-  },
-  "pending_publication": [
-    "examples/completed_run/rejects.csv",
-    "examples/completed_run/run_history.csv",
-    "learning/examples/sales_preview.csv",
-    "reference/Data/cleaned_Data/customers_clean.csv",
-    "reference/Data/cleaned_Data/inventory_clean.csv",
-    "reference/Data/cleaned_Data/products_clean.csv",
-    "reference/Data/cleaned_Data/sales_clean.csv",
-    "reference/Data/cleaned_Data/stores_clean.csv",
-    "reference/Data/cleaned_Data/suppliers_clean.csv",
-    "reference/Data/mappings/payment_method_mapping.csv"
-  ]
+  }
 }

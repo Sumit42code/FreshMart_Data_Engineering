@@ -42,4 +42,4 @@ Phir ye files kholo:
 
 Daily automatic GitHub run activate karne ke exact steps `docs/GITHUB_SETUP.md` mein hain. PostgreSQL + dbt ke steps `docs/POSTGRES_DBT.md` mein hain. In dono guides ko first command ke saath mix karne ki zaroorat nahi.
 
-Ye synthetic portfolio pipeline hai. GitHub Actions schedule, hosted PostgreSQL, Azure aur existing Power BI report tumhare accounts mein abhi deploy/configure nahi kiye gaye hain.
+Ye synthetic portfolio pipeline hai. Is GitHub repository mein daily workflow configured hai; Actions tab par actual run results dekho. Hosted PostgreSQL, Azure aur existing Power BI publication alag optional setup hain; unhe provision nahi kiya gaya hai.

@@ -1,0 +1,122 @@
+product_id,product_name,category,subcategory,supplier_id,purchase_cost,selling_price,reorder_level,cost_imputed_flag
+PRD0001,Tomato Sauce Pack 6,Pantry,Sauces,SUP025,2.00,2.96,26,FALSE
+PRD0002,Standard Milk 1L,Dairy,Milk,SUP012,5.58,8.19,18,FALSE
+PRD0003,Baked Beans Pack 6,Pantry,Canned Food,SUP021,5.39,8.72,12,FALSE
+PRD0004,White Bread 1L,Bakery,Bread,SUP021,7.33,12.06,43,FALSE
+PRD0005,Bacon Pack 12,Meat,Pork,SUP002,14.01,16.50,28,FALSE
+PRD0006,Milk Chocolate 500g,Snacks,Chocolate,SUP023,16.51,23.67,28,FALSE
+PRD0007,Bacon 1L,Meat,Pork,SUP005,16.02,23.57,24,FALSE
+PRD0008,Sourdough 2L,Bakery,Bread,SUP014,10.07,15.34,45,FALSE
+PRD0009,Milk Chocolate 500g,Snacks,Chocolate,SUP002,9.56,11.43,15,FALSE
+PRD0010,Sourdough 1L,Bakery,Bread,SUP020,11.06,14.85,37,FALSE
+PRD0011,Still Water Pack 6,Beverages,Water,SUP018,13.20,19.68,25,FALSE
+PRD0012,Spaghetti 1L,Pantry,Rice & Pasta,SUP024,3.52,4.05,24,FALSE
+PRD0013,Sourdough 1kg,Bakery,Bread,SUP007,15.28,21.45,17,FALSE
+PRD0014,Basmati Rice 2L,Pantry,Rice & Pasta,SUP012,6.38,7.40,27,FALSE
+PRD0015,Chicken Breast 2L,Meat,Chicken,SUP016,17.09,20.39,12,FALSE
+PRD0016,Sourdough 1L,Bakery,Bread,SUP017,17.09,21.06,35,FALSE
+PRD0017,Pork Sausages Pack 6,Meat,Pork,SUP022,4.26,5.56,31,FALSE
+PRD0018,Toilet Paper 500g,Household,Paper Products,SUP019,4.66,6.15,43,FALSE
+PRD0019,Pork Chops 250g,Meat,Pork,SUP008,2.02,2.96,12,FALSE
+PRD0020,Potatoes 2L,Fruit & Vegetables,Fresh Vegetables,SUP007,4.89,7.26,42,FALSE
+PRD0021,Croissant Pack 12,Bakery,Pastries,SUP004,8.94,12.10,14,FALSE
+PRD0022,Dark Chocolate 1L,Snacks,Chocolate,SUP022,8.83,13.37,14,FALSE
+PRD0023,Carrots Pack 12,Fruit & Vegetables,Fresh Vegetables,SUP007,15.62,19.91,42,FALSE
+PRD0024,Laundry Powder 500g,Household,Cleaning,SUP003,5.59,7.13,36,FALSE
+PRD0025,Almond Milk 2L,Dairy,Milk,SUP025,15.18,24.81,23,FALSE
+PRD0026,Muffin 1L,Bakery,Pastries,SUP002,4.48,6.05,18,FALSE
+PRD0027,Corn Chips 1kg,Snacks,Chips,SUP010,16.74,25.82,35,FALSE
+PRD0028,Dishwashing Liquid 1kg,Household,Cleaning,SUP024,4.54,5.35,42,FALSE
+PRD0029,Potatoes 250g,Fruit & Vegetables,Fresh Vegetables,SUP017,10.85,15.21,18,FALSE
+PRD0030,Bananas 250g,Fruit & Vegetables,Fresh Fruit,SUP008,11.03,16.41,33,FALSE
+PRD0031,Greek Yoghurt 2L,Dairy,Yoghurt,SUP014,11.03,16.10,45,FALSE
+PRD0032,Baked Beans Pack 6,Pantry,Canned Food,SUP013,13.12,16.65,16,FALSE
+PRD0033,Apple Juice Pack 12,Beverages,Juice,SUP020,16.89,19.50,44,FALSE
+PRD0034,Almond Milk 500g,Dairy,Milk,SUP012,10.31,11.55,12,TRUE
+PRD0035,Rump Steak 500g,Meat,Beef,SUP010,8.34,11.86,41,FALSE
+PRD0036,Potatoes 500g,Fruit & Vegetables,Fresh Vegetables,SUP024,11.20,8.53,43,TRUE
+PRD0037,Muffin 2L,Bakery,Pastries,SUP022,4.42,5.84,24,FALSE
+PRD0038,Toilet Paper 250g,Household,Paper Products,SUP002,11.71,18.32,8,FALSE
+PRD0039,Spaghetti 500g,Pantry,Rice & Pasta,SUP014,13.55,19.32,43,FALSE
+PRD0040,Apples Pack 6,Fruit & Vegetables,Fresh Fruit,SUP012,16.35,23.26,45,FALSE
+PRD0041,Croissant 250g,Bakery,Pastries,SUP002,6.10,9.76,30,FALSE
+PRD0042,Pork Chops Pack 6,Meat,Pork,SUP014,2.57,3.96,17,FALSE
+PRD0043,Chicken Breast 1L,Meat,Chicken,SUP011,1.23,1.87,34,FALSE
+PRD0044,Beef Mince Pack 12,Meat,Beef,SUP002,12.86,17.25,38,FALSE
+PRD0045,Chicken Drumsticks 1kg,Meat,Chicken,SUP008,7.31,9.36,22,TRUE
+PRD0046,Kiwifruit 1kg,Fruit & Vegetables,Fresh Fruit,SUP025,5.59,6.62,25,FALSE
+PRD0047,Pasta Sauce 1L,Pantry,Sauces,SUP011,12.49,19.63,9,FALSE
+PRD0048,Cheddar Cheese 2L,Dairy,Cheese,SUP004,17.36,22.27,35,FALSE
+PRD0049,Soy Sauce 1L,Pantry,Sauces,SUP013,11.23,15.79,44,FALSE
+PRD0050,Beef Mince Pack 6,Meat,Beef,SUP018,8.30,11.70,20,FALSE
+PRD0051,Baked Beans Pack 6,Pantry,Canned Food,SUP022,16.64,24.32,15,FALSE
+PRD0052,Sparkling Water Pack 6,Beverages,Water,SUP010,7.82,10.57,43,FALSE
+PRD0053,Wholemeal Bread Pack 6,Bakery,Bread,SUP006,16.97,25.26,44,FALSE
+PRD0054,Tropical Juice Pack 12,Beverages,Juice,SUP014,0.81,1.05,45,FALSE
+PRD0055,Canned Tomatoes 1L,Pantry,Canned Food,SUP024,12.42,17.46,18,FALSE
+PRD0056,Edam Cheese Pack 6,Dairy,Cheese,SUP025,11.69,15.40,23,FALSE
+PRD0057,Cola 500g,Beverages,Soft Drinks,SUP016,1.22,1.55,12,FALSE
+PRD0058,Tissues 2L,Household,Paper Products,SUP016,4.14,6.20,33,FALSE
+PRD0059,Whole Chicken Pack 6,Meat,Chicken,SUP025,0.90,1.37,14,FALSE
+PRD0060,Salted Chips Pack 12,Snacks,Chips,SUP002,17.28,24.35,43,FALSE
+PRD0061,Chicken Drumsticks 500g,Meat,Chicken,SUP018,14.58,21.63,28,FALSE
+PRD0062,Tissues 1L,Household,Paper Products,SUP016,16.23,24.70,36,FALSE
+PRD0063,Ginger Beer 1kg,Beverages,Soft Drinks,SUP021,13.97,19.71,23,FALSE
+PRD0064,Orange Juice Pack 6,Beverages,Juice,SUP011,5.71,7.34,42,FALSE
+PRD0065,Standard Milk 500g,Dairy,Milk,SUP007,7.39,9.06,12,FALSE
+PRD0066,Dark Chocolate 2L,Snacks,Chocolate,SUP014,8.81,10.41,32,FALSE
+PRD0067,Broccoli 250g,Fruit & Vegetables,Fresh Vegetables,SUP013,17.02,22.11,34,FALSE
+PRD0068,Beef Mince 1kg,Meat,Beef,SUP011,8.30,9.67,33,FALSE
+PRD0069,Croissant 2L,Bakery,Pastries,SUP019,9.99,16.02,44,FALSE
+PRD0070,Kiwifruit 500g,Fruit & Vegetables,Fresh Fruit,SUP009,15.71,19.49,32,FALSE
+PRD0071,Penne 1kg,Pantry,Rice & Pasta,SUP009,6.61,10.51,34,FALSE
+PRD0072,Lemonade 250g,Beverages,Soft Drinks,SUP012,13.68,16.09,22,FALSE
+PRD0073,Greek Yoghurt Pack 12,Dairy,Yoghurt,SUP001,1.33,1.69,17,FALSE
+PRD0074,Chicken Drumsticks Pack 6,Meat,Chicken,SUP015,2.77,4.50,24,FALSE
+PRD0075,Basmati Rice Pack 12,Pantry,Rice & Pasta,SUP004,14.89,24.31,45,FALSE
+PRD0076,Onions Pack 6,Fruit & Vegetables,Fresh Vegetables,SUP023,16.42,21.96,20,FALSE
+PRD0077,Natural Yoghurt Pack 12,Dairy,Yoghurt,SUP025,11.59,13.92,27,FALSE
+PRD0078,Greek Yoghurt 1kg,Dairy,Yoghurt,SUP003,9.96,14.75,40,FALSE
+PRD0079,Penne Pack 12,Pantry,Rice & Pasta,SUP012,9.23,12.62,37,FALSE
+PRD0080,Croissant Pack 6,Bakery,Pastries,SUP020,9.77,14.41,42,FALSE
+PRD0081,Paper Towels Pack 12,Household,Paper Products,SUP008,13.37,17.17,13,FALSE
+PRD0082,Orange Juice Pack 12,Beverages,Juice,SUP013,8.79,12.79,29,FALSE
+PRD0083,Carrots 500g,Fruit & Vegetables,Fresh Vegetables,SUP009,9.19,12.20,29,FALSE
+PRD0084,Sparkling Water 2L,Beverages,Water,SUP003,0.97,1.58,23,FALSE
+PRD0085,Chocolate Bar Pack 12,Snacks,Chocolate,SUP023,4.93,6.84,39,FALSE
+PRD0086,Dishwashing Liquid 1kg,Household,Cleaning,SUP010,4.61,6.90,45,FALSE
+PRD0087,Tuna 2L,Pantry,Canned Food,SUP018,6.71,11.06,29,FALSE
+PRD0088,Soy Sauce 1kg,Pantry,Sauces,SUP024,6.07,7.68,20,FALSE
+PRD0089,Brown Rice 500g,Pantry,Rice & Pasta,SUP024,4.52,6.29,45,FALSE
+PRD0090,Cola 1kg,Beverages,Soft Drinks,SUP001,4.71,5.84,42,FALSE
+PRD0091,Croissant 250g,Bakery,Pastries,SUP005,10.32,15.47,39,FALSE
+PRD0092,Almond Milk 1kg,Dairy,Milk,SUP006,8.87,12.15,11,FALSE
+PRD0093,Orange Juice Pack 12,Beverages,Juice,SUP019,1.92,2.68,11,FALSE
+PRD0094,Sourdough 1kg,Bakery,Bread,SUP018,2.27,2.89,34,FALSE
+PRD0095,Bacon 1L,Meat,Pork,SUP019,16.43,21.34,35,FALSE
+PRD0096,Still Water 2L,Beverages,Water,SUP025,17.31,20.77,21,FALSE
+PRD0097,Beef Sausages 250g,Meat,Beef,SUP003,3.50,4.33,18,FALSE
+PRD0098,Broccoli Pack 6,Fruit & Vegetables,Fresh Vegetables,SUP008,11.01,14.26,26,FALSE
+PRD0099,Sparkling Water 250g,Beverages,Water,SUP021,12.62,20.34,45,FALSE
+PRD0100,Beef Mince 2L,Meat,Beef,SUP009,8.90,5.72,17,TRUE
+PRD0101,Standard Milk Pack 12,Dairy,Milk,SUP019,10.31,9.28,26,TRUE
+PRD0102,Laundry Powder Pack 6,Household,Cleaning,SUP009,6.03,8.15,40,FALSE
+PRD0103,Toilet Paper 2L,Household,Paper Products,SUP011,1.49,2.04,24,FALSE
+PRD0104,Bananas Pack 6,Fruit & Vegetables,Fresh Fruit,SUP001,15.18,21.82,25,FALSE
+PRD0105,Kiwifruit 2L,Fruit & Vegetables,Fresh Fruit,SUP006,12.77,19.31,45,TRUE
+PRD0106,Crackers 250g,Snacks,Biscuits,SUP011,8.88,12.03,14,FALSE
+PRD0107,Muffin Pack 6,Bakery,Pastries,SUP013,9.32,13.81,43,FALSE
+PRD0108,Potatoes 1kg,Fruit & Vegetables,Fresh Vegetables,SUP025,5.14,6.21,33,FALSE
+PRD0109,Broccoli 250g,Fruit & Vegetables,Fresh Vegetables,SUP025,4.03,5.36,39,FALSE
+PRD0110,Dishwashing Liquid 1kg,Household,Cleaning,SUP015,10.25,16.54,39,FALSE
+PRD0111,Almond Milk 2L,Dairy,Milk,SUP010,14.55,21.90,43,FALSE
+PRD0112,Potatoes 500g,Fruit & Vegetables,Fresh Vegetables,SUP015,17.87,28.71,15,FALSE
+PRD0113,Danish 1kg,Bakery,Pastries,SUP016,9.55,12.29,38,FALSE
+PRD0114,Beef Sausages 500g,Meat,Beef,SUP017,7.40,11.92,16,FALSE
+PRD0115,Mozzarella 1kg,Dairy,Cheese,SUP001,16.87,23.68,26,FALSE
+PRD0116,Sparkling Water Pack 12,Beverages,Water,SUP012,3.36,4.77,29,FALSE
+PRD0117,Dark Chocolate Pack 12,Snacks,Chocolate,SUP019,4.04,6.05,32,FALSE
+PRD0118,Beef Mince 1kg,Meat,Beef,SUP013,13.61,20.45,32,FALSE
+PRD0119,Croissant 500g,Bakery,Pastries,SUP004,9.44,13.64,36,FALSE
+PRD0120,Fruit Yoghurt 250g,Dairy,Yoghurt,SUP021,13.23,17.93,17,FALSE
+

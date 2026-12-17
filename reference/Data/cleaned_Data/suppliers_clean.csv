@@ -1,0 +1,27 @@
+supplier_id,supplier_name,supplier_country,average_delivery_days,delivery_days_imputed_flag
+SUP001,Supplier 01 Ltd,USA,5,No
+SUP002,Supplier 02 Ltd,USA,19,No
+SUP003,Supplier 03 Ltd,New Zealand,20,No
+SUP004,Supplier 04 Ltd,India,3,No
+SUP005,Supplier 05 Ltd,New Zealand,4,No
+SUP006,Supplier 06 Ltd,Australia,9,No
+SUP007,Supplier 07 Ltd,Thailand,21,No
+SUP008,Supplier 08 Ltd,New Zealand,19,No
+SUP009,Supplier 09 Ltd,Australia,19,No
+SUP010,Supplier 10 Ltd,India,9,No
+SUP011,Supplier 11 Ltd,India,20,No
+SUP012,Supplier 12 Ltd,China,2,No
+SUP013,Supplier 13 Ltd,Australia,15,No
+SUP014,Supplier 14 Ltd,China,10,No
+SUP015,Supplier 15 Ltd,Australia,8,No
+SUP016,Supplier 16 Ltd,China,5,No
+SUP017,Supplier 17 Ltd,New Zealand,14,No
+SUP018,Supplier 18 Ltd,New Zealand,13,No
+SUP019,Supplier 19 Ltd,China,21,No
+SUP020,Supplier 20 Ltd,China,13,Yes
+SUP021,Supplier 21 Ltd,USA,16,No
+SUP022,Supplier 22 Ltd,Thailand,13,Yes
+SUP023,Supplier 23 Ltd,India,4,No
+SUP024,Supplier 24 Ltd,Thailand,13,Yes
+SUP025,Supplier 25 Ltd,USA,21,No
+

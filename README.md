@@ -1,6 +1,9 @@
 # FreshMart NZ — Retail Data Engineering
 
-> Repository setup is in progress. Application code is uploaded for review. Reference CSV publication requires the owner's explicit approval; GitHub workflows are staged in `.github/pending-workflows/` and are not active yet. The downloaded complete ZIP still runs locally. See `SETUP_STATUS.md`.
+[![Validation](https://github.com/Sumit42code/FreshMart_Data_Engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/Sumit42code/FreshMart_Data_Engineering/actions/workflows/ci.yml)
+[![Overnight](https://github.com/Sumit42code/FreshMart_Data_Engineering/actions/workflows/overnight.yml/badge.svg)](https://github.com/Sumit42code/FreshMart_Data_Engineering/actions/workflows/overnight.yml)
+
+GitHub automation is configured for daily synthetic sales. The schedule is 14:17 UTC (03:17 NZDT / 02:17 NZST); the badges link to actual run results. The small demo warehouse persists on the separate `freshmart-demo-state` branch.
 
 A complete batch pipeline built on Sumit Uniyal's existing Excel, PostgreSQL and Power BI FreshMart project. It preserves the original retail data and adds an HTTP/CSV source, immutable raw history, validation, quarantine, transactional upserts, exact reconciliation, PostgreSQL/dbt models and scheduled GitHub workflows.
 
