@@ -1,11 +1,11 @@
 # FreshMart morning report
 
-Expected batch: 2026-12-27  
+Expected batch: 2026-12-28  
 Freshness: SUCCESS / fresh=True  
 Latest run: SUCCESS  
-Sales: 12,720 transactions / 34,154 units  
-Revenue: NZD 428590.03  
-Profit: NZD 103679.02  
+Sales: 12,780 transactions / 34,334 units  
+Revenue: NZD 430656.73  
+Profit: NZD 104118.50  
 Latest rejected rows: 0
 
 Check `rejects.csv` for quarantine reasons and `run_history.csv` for every attempt.
